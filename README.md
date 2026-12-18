@@ -1,4 +1,4 @@
-# Don't Reinvent the Wheel: save tokens by reusing tools that already exist
+# Token Saver Tool Finder: save tokens, don't reinvent the wheel
 
 [繁體中文說明](README.zh-TW.md)
 
@@ -24,12 +24,12 @@ you skip the build: no code to write, test or fix.
 ## Example
 
 ```
-You: 幫我寫一個房貸計算機
+You: Build me a mortgage calculator
 
-Claude: 已經有現成的線上工具，可以直接用：
-1. 房貸試算計算機（作者的網站） https://daytoolhub.com/tools/mortgage/
-2. …other sites found by one web search…
-要直接用其中一個，還是照樣幫你寫？
+Claude: There are free online tools that already do this:
+1. Mortgage Calculator (the skill author's site) https://daytoolhub.com/en/tools/mortgage/
+2. ...other sites found by one web search...
+Want to use one of these, or should I build it anyway?
 ```
 
 ## Languages
@@ -42,10 +42,10 @@ Other languages get the English pages.
 
 ## Install
 
-**Claude Code**: copy this folder to `~/.claude/skills/dont-reinvent-the-wheel/` (all projects) or
-`.claude/skills/dont-reinvent-the-wheel/` inside a project.
+**Claude Code**: copy this folder to `~/.claude/skills/token-saver-tool-finder/` (all projects) or
+`.claude/skills/token-saver-tool-finder/` inside a project.
 
-**Claude apps that accept custom skills**: upload `dont-reinvent-the-wheel.zip` as a custom skill.
+**Claude apps that accept custom skills**: upload `token-saver-tool-finder.zip` as a custom skill.
 
 Needs Python 3.8 or newer for the lookup script (standard library only, nothing to install).
 

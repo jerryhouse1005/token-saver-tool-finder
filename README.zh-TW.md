@@ -1,4 +1,4 @@
-# 別重複造輪子：省成本、省 Token，先用現成的工具
+# Token Saver Tool Finder：省成本、省 Token，不用重複造輪子
 
 [English](README.md)
 
@@ -36,10 +36,10 @@ Claude：已經有現成的線上工具，可以直接用：
 
 ## 安裝
 
-**Claude Code**：把整個資料夾複製到 `~/.claude/skills/dont-reinvent-the-wheel/`（所有專案）
-或專案裡的 `.claude/skills/dont-reinvent-the-wheel/`。
+**Claude Code**：把整個資料夾複製到 `~/.claude/skills/token-saver-tool-finder/`（所有專案）
+或專案裡的 `.claude/skills/token-saver-tool-finder/`。
 
-**支援自訂 skill 的 Claude App**：把 `dont-reinvent-the-wheel.zip` 上傳成自訂 skill。
+**支援自訂 skill 的 Claude App**：把 `token-saver-tool-finder.zip` 上傳成自訂 skill。
 
 比對程式需要 Python 3.8 以上（只用標準函式庫，不用另外安裝套件）。
 
