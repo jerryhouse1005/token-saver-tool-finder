@@ -1,0 +1,294 @@
+# slug	English title	short description  (source: https://daytoolhub.com/llms.txt, read 2026-12-18)
+buffett-quotes	Warren Buffett Memorial Quote Cards	Memorial quote card generator with PNG export
+taiwan-trader-toolkit	Taiwan Futures Trader Toolkit	Taiwan futures P&L, margin, conversion, settlement tools
+charlie-munger-quotes	In Memory of Charlie Munger	Sourced Munger quote cards, downloadable as PNG
+elon-musk-quotes	Elon Musk Quotes	Sourced quote cards on innovation and space
+steve-jobs-quotes	Steve Jobs Quotes	Sourced quote cards on work and design
+naval-ravikant-quotes	Naval Ravikant Quotes	Sourced quote cards on wealth and happiness
+currency	Currency Converter	Converts across 20 currencies using cached rates
+calendar-2027	2027 Calendar & Public Holidays	Taiwan 2027 days off and long weekends
+mortgage	Mortgage Calculator	Compares loan structures and total interest costs
+compound-interest	Compound Interest & DCA Calculator	Investment growth for lump sums and monthly contributions
+image-converter	Image Format Converter	Converts JPG and PNG images between formats locally
+audio-converter	Audio Format Converter	Converts audio into several browser-supported formats
+image-to-svg	Image to SVG	Traces raster images into editable SVG paths
+bmi-tdee	BMI & TDEE Calculator	BMI, BMR, TDEE and daily calorie estimates
+food-nutrition	Food Nutrition and Calorie Calculator	Nutrition totals based on grams eaten
+tarot	Online Tarot Reading	Major Arcana readings in several spreads
+temple-lots	Taiwan Temple Fortune Sticks & Moon Blocks	Simulated Taiwanese temple fortune lots and blocks
+moon-blocks	Taiwanese Moon Block Toss	Virtual moon block toss with three outcomes
+bazi	BaZi Four Pillars Calculator	Four Pillars chart with solar terms and elements
+ziwei	Zi Wei Dou Shu Chart	Zi Wei Dou Shu palace chart generator
+iching	I Ching 64-Hexagram Divination	Three-coin I Ching divination with hexagram mapping
+astrology	Western Astrology Natal Chart	Natal chart with planets, ascendant, aspects
+life-path	Life Path Numerology Calculator	Life path number from birth date digits
+omikuji	Japanese Shrine Omikuji	Virtual shrine fortune draw with themes
+horoscope	12 Zodiac Horoscope	Daily, weekly, monthly zodiac scores with radar chart
+muse-invite-codes	Muse Invite Codes	Shared invite code board with posting limits
+lottery-numbers	Lottery Number Sampling Generator	Educational random draw demo, not for betting
+calculator	Standard Calculator	Exact decimal calculator with memory and history
+lucky-wheel	Spin the Wheel Picker	Random wheel picker for custom or preset items
+pomodoro-timer	Pomodoro Timer	Focus and break timer with stats tracking
+countdown-timer	Countdown Timer	Duration and target-date countdown with alarms
+hourglass-timer	Online Hourglass Timer	Animated sandglass timer with custom durations
+raffle-draw	Online Raffle & Lucky Draw	Random raffle winners with countdown and sounds
+habit-tracker	Task Check-in & Pie Progress Tracker	Daily check-ins and pie progress charts
+age-workdays	Age & Business Days Calculator	Exact age and workday counting
+audio-track-separator	Stereo Audio Track Separator	Splits stereo into left-right or mid-side
+image-watermark	Image Watermark	Adds text or logo watermark to images
+video-watermark	Video Watermark	Burns text or logo watermark into videos
+remove-image-background	Remove Image Background to PNG	Color-based background removal to transparent PNG
+music-tempo-pitch	Music BPM, Key, Tempo and Pitch	Estimates BPM and key; adjusts tempo and pitch
+name-svg-avatar	Name to Two-Tone SVG Avatar	Generates geometric SVG avatars from names
+pdf-redaction	PDF Redaction Tool	Masks pages and exports a flattened PDF
+white-noise	White Noise and Nature Sounds	Looping nature and rain sound playback
+flashcards	Vocabulary Flashcards	Personal flashcards stored in your browser
+sky-lantern	Release a Sky Lantern Online	Animated virtual lantern with a wish
+word-counter	Word & Character Counter	Counts words, characters and reading time locally
+black-noise	Black Noise and City Sound Effects	Plays siren and city sound effects
+decibel-meter	Online Decibel Meter	Estimates real-time sound levels from microphone
+snake-game	Snake Game	Classic snake game with keys or swipes
+whitespace-converter	Whitespace & Line Break Converter	Cleans whitespace, line breaks and delimiters
+air-shooter	Starline Intercept - 2D Air Shooter	Arcade shooter with bosses and upgrades
+srt-to-text	SRT Subtitle to Text Converter	Converts subtitle files to clean text locally
+audio-to-text	Audio to Text Converter	On-device speech-to-text using Whisper Tiny
+qr-code-generator	QR Code Generator	Customizable QR codes as PNG or SVG
+led-marquee	LED Marquee	Scrolling LED-style text display
+scoreboard	Match Scoreboard	Tap-to-score home and away scoreboard
+password-generator	Strong Password Generator	Secure passwords with entropy measurement
+pie-chart-maker	Pie Chart Maker	Builds pie charts from category values
+gantt-chart-maker	Gantt Chart Maker	Project timeline charts from task dates
+bar-chart-maker	Bar Chart Maker	Grouped bar charts from category data
+line-chart-maker	Line Chart Maker	Line charts for values across periods
+heatmap-maker	Heatmap Maker	Color-coded grid heatmaps from numbers
+scatter-plot-maker	Scatter Plot Maker	Scatter plots from paired X and Y values
+url-codec	URL Encode & Decode	Percent-encodes and decodes URLs locally
+bingo-game	Bingo Game and Number Caller	Bingo caller and player card game
+jwt-decoder	JWT Payload Decoder	Decodes JWTs and verifies HMAC signatures locally
+dice-roller	Dice Roller Game	Rolls one to six dice with history
+coin-flip	Coin Flip Game	Random coin flips with running totals
+ticket-countdown	Ticket Sale Countdown	Countdown with alerts before ticket sales
+shopping-countdown	Product Launch Countdown	Countdown with alerts before product launches
+scientific-calculator	Scientific & Engineering Calculator	Scientific calculator with safe expression parsing
+christmas-party-slots	Christmas Party Slots	Holiday slot machine game with gift counter
+lot-draw-game	Draw Lots Game	Draws lots from a customizable pot
+markdown-editor	Markdown Editor	Markdown editor with preview and exports
+stardust-maze	Stardust Munch	Maze game dodging pursuers while eating dots
+planning-poker	Agile Planning Poker	Team estimation poker in shared rooms
+emoji-copy	Emoji Copy and Paste	Browse, search and copy Unicode emoji
+ip-monitor	IP Checker & Change Monitor	Monitors public IP with change alerts
+symbol-copy	Special Symbol Copy and Paste	Copy arrows, math, currency and typography symbols
+google-emoji-copy	Google Emoji Copy and Paste	Copy emoji previewed in Google's Noto font
+twitter-symbol-copy	Twitter Emoji and Symbol Copy	Copy Twemoji-style emoji and social symbols
+random-group-generator	Random Group Generator	Splits names into balanced random groups
+date-countdown	Date Countdown	Countdown to a chosen local date
+image-size-generator	Free Image Size Generator	Placeholder images at custom sizes
+lucky-cat	Online Lucky Cat	Animated virtual maneki-neko with interactions
+new-year-countdown	New Year Countdown	Countdown to next January 1 midnight
+lunar-new-year-countdown	Lunar New Year Countdown	Countdown to lunar new year midnight
+money-tree	Online Money Tree	Animated virtual crystal money tree
+lunar-almanac	Traditional Lunar Almanac	Lunar calendar with traditional activity guidance
+salt-lamp	Online Salt Lamp	Virtual Himalayan salt lamp with dimming
+amethyst-crystal	Online Amethyst Crystal	Interactive amethyst geode with light effects
+standby-clock	Standby Clock and Calendar	Full-screen clock and monthly calendar
+image-crop	Image Crop Tool	Crops images and downloads as PNG
+xbox-controller-test	Xbox Controller Drift Tester	Tests controller drift and inputs locally
+image-rotate	Image Rotation Tool	Rotates images by 90 degrees or custom angle
+wishing-well	Online Wishing Well	Virtual wishing well with coin animation
+image-resize	Image Resize Tool	Resizes images to set dimensions
+wealth-talisman	Online Wealth Talisman	Virtual prosperity talisman with PNG downloads
+fortune-spinner	Online Fortune Spinner	3D fortune wheel with spin physics
+image-compress	Image File Compressor	Compresses images as JPEG or WebP
+image-add-text	Add Text to Image	Adds styled text to images as PNG
+prayer-beads	Online Prayer Beads	Digital mala counter with bead presets
+annual-leave	Taiwan Annual Leave Calculator	Taiwan annual leave days by service years
+image-straighten	Image Straighten Tool	Levels photos with small angle adjustments
+image-privacy-blur	Image Mosaic and Region Blur	Pixelates or blurs selected image areas
+overtime-pay	Taiwan Overtime Pay Calculator	Overtime pay example for a Taiwan salary
+image-warmth	Image Color Temperature Tool	Warms or cools photo colors
+taiwan-futures-pnl	Taiwan Index Futures P&L Calculator	Futures profit and loss including fees
+ai-background-removal	AI Background Removal and Brush	On-device AI background removal with brushes
+position-size	Position Size Calculator	Position size from risk limits
+tradingview-backtest-overlay	TradingView Backtest Overlay	Combines strategy trades into cumulative P&L curves
+vat-calculator	VAT Calculator	Adds or removes VAT from prices
+income-tax-tw	Taiwan Income Tax Estimator	Estimates Taiwan comprehensive income tax
+labor-insurance-tw	Taiwan Labor & Health Insurance Calculator	Estimates take-home pay after insurance
+fire-calculator	FIRE Retirement Age Calculator	Estimates earliest retirement age
+year-end-bonus-tax-tw	Taiwan Year-End Bonus Calculator	Bonus tax and supplementary premium estimate
+split-bill	Bill Splitter	Splits expenses and shows who owes
+unit-price-compare	Unit Price Comparison Calculator	Compares prices per standard unit
+discount-calculator	Discount Calculator	Computes final price after discounts
+stock-fee-tw	Taiwan Stock Trading Fee Calculator	Estimates Taiwan commission and transaction tax
+water-intake	Daily Water Intake Calculator	Estimates daily fluid needs by body weight
+sleep-cycle	Sleep Cycle Calculator	Suggests bedtimes and wake times by cycle
+pace-calculator	Running Pace Calculator	Calculates pace, finish time and distance
+time-zone-converter	UTC Time Zone Converter & Meeting Planner	Converts times across zones for meetings
+ping-converter	Ping to Square Meter & Square Foot Converter	Converts ping to square meters and feet
+world-clock	World Clock	Current local time in world cities
+stopwatch	Online Stopwatch with Laps and CSV Export	Stopwatch with laps and CSV export
+random-number	Random Number Generator	Secure random numbers with optional no-repeats
+barcode-generator	Barcode Generator (Code 128, EAN-13, UPC-A)	Generates Code 128, EAN and UPC barcodes
+qr-code-scanner	QR Code Scanner	Scans QR codes from camera or image
+exif-viewer	EXIF Viewer and Remover	Views and removes photo metadata, including GPS
+image-to-pdf	Image to PDF Converter	Converts JPG and PNG images into PDF
+pdf-merge	Merge PDF Files	Merges PDFs locally without rasterizing pages
+pdf-split	Split PDF and Extract Pages	Splits PDFs and extracts chosen page ranges
+pdf-to-image	PDF to Image Converter	Converts PDF pages to PNG or JPG
+image-ocr	Image to Text (OCR)	Extracts text from images using OCR
+metronome	Online Metronome with Tap Tempo	Metronome with tap tempo and bar accents
+instrument-tuner	Online Tuner for Guitar, Ukulele, Bass and Violin	Instrument tuner with cents and reference pitch
+zodiac-age-chart	Chinese Zodiac Age Chart and Calculator	Chinese zodiac sign by birth and lunar year
+lunar-solar-converter	Lunar to Solar Calendar Converter	Converts lunar and solar calendar dates
+secret-santa	Secret Santa Generator	Encrypted private Secret Santa draw links
+typing-test	Typing Speed Test	Measures typing speed and accuracy
+reaction-time	Reaction Time Test	Measures visual reaction time over five rounds
+sudoku	Sudoku	Sudoku in four levels with hints
+case-converter	Case Converter	Converts text between title, snake and other cases
+tilt-maze	Tilt Ball Maze	Tilt-controlled steel ball maze game
+text-diff	Text Diff Checker	Compares two texts by line, word or character
+chinese-converter	Traditional / Simplified Chinese Converter	Converts Chinese scripts and regional vocabulary
+text-to-speech	Text to Speech	Reads text aloud with browser voices
+fancy-text	Fancy Text Generator	Converts letters into Unicode decorative styles
+json-formatter	JSON Formatter & Validator	Formats and validates JSON with plain explanations
+base64-codec	Base64 Encode & Decode	Encodes and decodes text, images and files
+hash-generator	Hash Generator (MD5, SHA-256, SHA-512, HMAC)	Generates MD5, SHA and HMAC hashes
+regex-tester	Regex Tester	Live regex matching, groups and replacement
+cron-expression	Cron Expression Parser	Explains cron schedules and shows next runs
+unix-timestamp	Unix Timestamp Converter	Converts Unix seconds and milliseconds to dates
+color-converter	Color Converter & Contrast Checker	Converts colors and checks WCAG contrast
+keyboard-tester	Online Keyboard Tester	Detects key presses to find keyboard faults
+favicon-generator	Favicon & Web Icon Generator	Generates favicons and app icons with HTML tags
+length-converter	Length Converter	Converts chi, shaku, metric and imperial lengths
+sutra-copying	Online Sutra Copying	Heart Sutra tracing for mindful copying
+volume-converter	Volume Converter	Converts liters, gallons, cups and cai
+incense-offering	Online Incense Offering	Virtual incense ritual for reflection
+weight-converter	Weight Converter	Converts jin, liang, kilograms and pounds
+invoice-lottery-tw	Taiwan Receipt Lottery Checker	Explains Taiwan invoice lottery prize amounts
+good-morning-image	Good Morning Image Maker	Creates greeting images with custom text
+taiwan-surf-waves	Taiwan Surf Report	Wave, period and wind data by Taiwan spot
+confession-room	Online Confession Room	Write a message and watch it burn
+online-chapel	Online Chapel	Virtual chapel with candles and daily verse
+screen-smash	Smash Your Screen	Stress-relief game breaking a canvas screen
+image-to-led	Image to LED Sign	Turns images into scrolling LED dot displays
+reincarnation-lottery	Reincarnation Lottery	Random country draw weighted by birth counts
+labor-pension-age-tw	Taiwan Labor Pension: Claim Early or Late?	Compares labor pension formulas and claim ages
+two-strangers-finder	Two Strangers Reconnect Board	Unofficial board for reconnecting with strangers
+utc-offset-clock	Current Time in Every UTC Offset	Live time for 40 UTC offsets
+expiry-heatmap	Expiry Date Heatmap and Renewal Tracker	Tracks expiry dates with urgency color tiles
+depreciation	Depreciation Calculator	Three depreciation methods with yearly schedules
+car-ownership-cost	Taiwan Car Ownership Cost Calculator	Estimates yearly and monthly car ownership costs
+labor-pension-tw	Taiwan Labor Pension Contribution Calculator	Estimates labor pension contributions by wage grade
+loan-prepayment	Loan Prepayment Calculator	Compares shorter term or lower payment savings
+installment-apr	Installment APR & EAR Calculator	Calculates true installment APR and EAR
+inflation-calculator	Inflation Purchasing Power Calculator	Shows real value and future cost of money
+savings-goal	Savings Goal Calculator	Monthly savings needed to reach a target
+tip-calculator	Tip Calculator & Bill Splitter	Calculates tip and per-person share
+rent-vs-buy	Rent vs. Buy Calculator	Compares net worth of renting versus buying
+dividend-yield-tw	Taiwan Stock Dividend Yield & NHI Calculator	Dividend yield and supplementary premium estimate
+freelancer-rate	Freelancer Rate & Project Quote Calculator	Hourly rate from an after-tax income target
+break-even	Break-Even Analysis & Chart Calculator	Break-even units and revenue with chart
+loan-comparison	Loan Comparison Calculator	Compares total cost of 2-4 loans
+due-date	Pregnancy Due Date & Week Calculator	Estimates due date from last period
+body-fat	Body Fat Percentage Calculator	Body fat estimate using tape measurements
+heart-rate-zones	Heart Rate Zones Calculator	Z1-Z5 zones by two calculation methods
+calorie-burn	Calories Burned Calculator	Calories burned estimated from MET values
+breathing-exercise	Guided Breathing Exercise	Box, 4-7-8 and coherent breathing guides
+macro-calculator	Macro Calculator	Converts calorie target into macronutrient grams
+shoe-size-converter	Shoe Size Converter	Converts shoe sizes across major standards
+packing-list	Travel Packing List Generator	Packing checklist scaled by trip length
+wifi-qr-code	Wi-Fi QR Code Generator	Printable Wi-Fi QR code card for guests
+image-color-picker	Image Color Picker	Picks pixel colors and extracts palettes
+gif-maker	GIF Maker from Images	Builds GIF animations from images locally
+screen-recorder	Online Screen Recorder	Records screen to local WebM video
+voice-recorder	Online Voice Recorder	Records microphone audio as WebM or WAV
+photo-collage	Photo Collage Maker	Grid photo collages exported as PNG or JPG
+meme-generator	Meme Generator	Adds captions to your own images
+signature-maker	Online Signature Maker	Draw or type signatures as PNG or SVG
+memory-match	Memory Match Card Game	Emoji card matching game in three grids
+aim-trainer	Aim Trainer & Click Reaction Test	Target reaction time and accuracy test
+math-drill	Mental Math Drill	Timed arithmetic practice in three tiers
+lorem-ipsum	Lorem Ipsum Generator	Placeholder text in three languages
+line-tools	Text Line Tools	Dedupe, sort, trim and number text lines
+severance-pay-tw	Taiwan Severance Pay Calculator	Severance pay and notice period calculator
+electricity-bill-tw	Taipower Electricity Bill & Appliance Calculator	Electricity bill estimates by usage tiers
+salary-converter	Salary Converter	Converts salary between annual, monthly, hourly
+pdf-compress	PDF Compressor	Compresses PDFs locally in the browser
+pdf-rotate-reorder	PDF Rotate, Reorder & Delete Pages	Rotates, reorders and deletes PDF pages
+passport-photo-maker	Passport & ID Photo Sheet Maker	Passport photo sheets at 300 DPI
+audio-trimmer	Online Audio Trimmer & Fade In/Out	Trims audio with fades, exports WAV locally
+temperature-converter	Temperature Converter	Converts Celsius, Fahrenheit and Kelvin
+aspect-ratio-calculator	Aspect Ratio & Resolution Calculator	Simplifies width and height into aspect ratios
+gpa-calculator	GPA Calculator	GPA on 4.0 and 4.3 scales
+pet-age-calculator	Pet Age Calculator	Converts cat and dog ages to human years
+og-preview	Social Share Card Preview & Meta / OG Generator	Previews social share cards across platforms
+number-base-converter	Number Base Converter	Converts numbers across bases 2-36
+markdown-table-generator	Markdown Table Generator	Builds Markdown tables from pasted spreadsheet data
+game-2048	2048 Puzzle Game	Tile-merging puzzle with undo
+military-recall-tw	Taiwan Military Recall Calculator	Recall training rules and allowances explained
+childcare-subsidy-tw	Taiwan Childcare Subsidy Calculator	Combines national and city birth subsidies
+foreign-caregiver-cost-tw	Taiwan Foreign Caregiver Cost Calculator	Monthly cost of a live-in foreign caregiver
+webm-to-mp4	WebM to MP4 Converter	Converts WebM videos to MP4 locally
+japan-snow-depth-map	Japan Snow Depth Map	Japan snow depth station ranking map
+canada-snow-depth-map	Canada Snow Depth Map	Canada snow depth station ranking map
+china-snow-forecast-map	Xinjiang & Harbin Snow Forecast Map	Snow forecasts for Xinjiang and Harbin
+my-kanji-of-the-year	My Kanji of the Year Quiz	Quiz to find your kanji of the year
+korea-snow-forecast-map	South Korea Ski Snow Forecast Map	Snow forecasts for South Korean ski resorts
+swiss-snow-depth-map	Swiss Snow Depth Map	Swiss snow depth station ranking map
+global-aurora-3d-map	Global Aurora 3D Globe	3D globe of aurora probabilities and clouds
+sweden-snow-depth-map	Sweden Snow Depth Map	Sweden snow depth station ranking map
+finland-snow-depth-map	Finland Snow Depth Map	Finland snow depth station ranking map
+france-snow-depth-map	France Snow Depth Map	France mountain snow depth ranking map
+minesweeper	Minesweeper Online	Classic minesweeper from beginner to expert
+pinyin-zhuyin	Chinese to Pinyin and Zhuyin Converter	Converts Chinese text to Pinyin or Zhuyin
+uuid-generator	UUID Generator: v4 and v7, Bulk	Generates v4 and v7 UUIDs in bulk
+css-gradient	CSS Gradient Generator	Builds linear and radial CSS gradients
+sql-formatter	SQL Formatter and Beautifier	Formats SQL queries without running them
+yaml-json-converter	YAML to JSON Converter and Validator	Converts YAML to JSON with error reporting
+leave-planner-tw	Taiwan 2027 Leave Planner	Finds longest long-weekend leave combinations
+amount-in-words-tw	Chinese Financial Numerals Converter	Converts amounts to Taiwanese formal numerals
+dead-pixel-test	Dead Pixel Test	Screen patterns to spot defects and bleed
+japan-tide-table	Japan Tide Table	Japanese port high and low tide times
+east-asia-earthquake-map	East Asia Earthquake Map	Recent East Asian earthquakes on a map
+world-radio-map	World Radio Map & Random Global Radio	Interactive map for listening to internet radio
+satellite-tracker	Live Satellite, ISS & Starlink Pass Tracker	Tracks ISS and Starlink satellites live
+global-disaster-map	Global Live Disaster Map	Maps wildfires, volcanoes and storms from NASA
+typhoon-tracker	West Pacific Typhoon Tracker	Typhoon tracks, distances and prep checklist
+taiwan-futures-margin	TAIEX Futures Margin Calculator	Calculates TMF margin and margin call levels
+taiwan-index-futures-converter	TX vs MTX vs TMF Converter	Converts TX, MTX, and TMF contract values
+taiwan-futures-settlement-countdown	TAIEX Futures Settlement Countdown	Shows TAIEX futures settlement dates
+leonardo-da-vinci-quotes	Leonardo da Vinci Quotes	Sourced quotes with downloadable PNG cards
+claude-monet-quotes	Claude Monet Quotes	Sourced quotes with downloadable PNG cards
+vincent-van-gogh-quotes	Vincent van Gogh Quotes	Sourced quotes with downloadable PNG cards
+pablo-picasso-quotes	Pablo Picasso Quotes	Sourced quotes with downloadable PNG cards
+salvador-dali-quotes	Salvador Dali Quotes	Sourced quotes with downloadable PNG cards
+marc-chagall-quotes	Marc Chagall Quotes	Sourced quotes with downloadable PNG cards
+mark-zuckerberg-quotes	Mark Zuckerberg Quotes	Sourced quotes with downloadable PNG cards
+bill-gates-quotes	Bill Gates Quotes	Sourced quotes with downloadable PNG cards
+cc-wei-quotes	C. C. Wei Quotes	Sourced quotes with downloadable PNG cards
+johann-sebastian-bach-quotes	Johann Sebastian Bach Quotes	Sourced quotes with downloadable PNG cards
+wolfgang-amadeus-mozart-quotes	Wolfgang Amadeus Mozart Quotes	Sourced quotes with downloadable PNG cards
+ludwig-van-beethoven-quotes	Ludwig van Beethoven Quotes	Sourced quotes with downloadable PNG cards
+franz-schubert-quotes	Franz Schubert Quotes	Sourced quotes with downloadable PNG cards
+frederic-chopin-quotes	Frederic Chopin Quotes	Sourced quotes with downloadable PNG cards
+johannes-brahms-quotes	Johannes Brahms Quotes	Sourced quotes with downloadable PNG cards
+claude-debussy-quotes	Claude Debussy Quotes	Sourced quotes with downloadable PNG cards
+giuseppe-verdi-quotes	Giuseppe Verdi Quotes	Sourced quotes with downloadable PNG cards
+thales-quotes	Thales of Miletus Quotes	Sourced quotes with downloadable PNG cards
+socrates-quotes	Socrates Quotes	Sourced quotes with downloadable PNG cards
+plato-quotes	Plato Quotes	Sourced quotes with downloadable PNG cards
+aristotle-quotes	Aristotle Quotes	Sourced quotes with downloadable PNG cards
+laozi-quotes	Laozi Quotes	Sourced quotes with downloadable PNG cards
+confucius-quotes	Confucius Quotes	Sourced quotes with downloadable PNG cards
+guiguzi-quotes	Guiguzi Quotes	Sourced quotes with downloadable PNG cards
+gautama-buddha-quotes	Gautama Buddha Quotes	Sourced quotes with downloadable PNG cards
+albert-einstein-quotes	Albert Einstein Quotes	Sourced quotes with downloadable PNG cards
+nikola-tesla-quotes	Nikola Tesla Quotes	Sourced quotes with downloadable PNG cards
+stephen-hawking-quotes	Stephen Hawking Quotes	Sourced quotes with downloadable PNG cards
+isaac-newton-quotes	Isaac Newton Quotes	Sourced quotes with downloadable PNG cards
+galileo-galilei-quotes	Galileo Galilei Quotes	Sourced quotes with downloadable PNG cards
+marie-curie-quotes	Marie Curie Quotes	Sourced quotes with downloadable PNG cards
+dmitri-mendeleev-quotes	Dmitri Mendeleev Quotes	Sourced quotes with downloadable PNG cards
+charles-darwin-quotes	Charles Darwin Quotes	Sourced quotes with downloadable PNG cards
+rosalind-franklin-quotes	Rosalind Franklin Quotes	Sourced quotes with downloadable PNG cards
+thomas-edison-quotes	Thomas Edison Quotes	Sourced quotes with downloadable PNG cards
+adam-smith-quotes	Adam Smith Quotes	Sourced quotes with downloadable PNG cards

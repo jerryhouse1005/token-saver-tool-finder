@@ -1,0 +1,7570 @@
+{
+ "site": "DayToolHub",
+ "base_url": "https://daytoolhub.com/",
+ "locale_prefix": {
+  "zh-Hant": "",
+  "zh-Hans": "zh-cn/",
+  "en": "en/",
+  "ja": "ja/",
+  "ko": "ko/"
+ },
+ "partial_locales": [
+  "ja",
+  "zh-Hans"
+ ],
+ "built": "2026-12-18",
+ "tool_count": 293,
+ "tools": [
+  {
+   "slug": "buffett-quotes",
+   "titles": {
+    "en": "Warren Buffett Memorial Quote Cards",
+    "zh-Hant": "致敬股神巴菲特紀念圖卡"
+   },
+   "description": "Memorial quote card generator with PNG export",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "warren buffett",
+    "buffett",
+    "巴菲特",
+    "股神",
+    "バフェット",
+    "버핏",
+    "warren buffett memorial quote cards",
+    "致敬股神巴菲特紀念圖卡",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "taiwan-trader-toolkit",
+   "titles": {
+    "en": "Taiwan Futures Trader Toolkit",
+    "zh-Hant": "台指期交易工具箱"
+   },
+   "description": "Taiwan futures P&L, margin, conversion, settlement tools",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "taiwan futures toolkit",
+    "台指期工具",
+    "期貨工具箱",
+    "台指期交易",
+    "taiwan futures trader toolkit",
+    "台指期交易工具箱"
+   ]
+  },
+  {
+   "slug": "charlie-munger-quotes",
+   "titles": {
+    "en": "In Memory of Charlie Munger",
+    "zh-Hant": "致敬查理・蒙格"
+   },
+   "description": "Sourced Munger quote cards, downloadable as PNG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "charlie munger",
+    "munger",
+    "蒙格",
+    "マンガー",
+    "멍거",
+    "in memory of charlie munger",
+    "致敬查理・蒙格",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "elon-musk-quotes",
+   "titles": {
+    "en": "Elon Musk Quotes",
+    "zh-Hant": "馬斯克語錄"
+   },
+   "description": "Sourced quote cards on innovation and space",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "elon musk",
+    "musk",
+    "馬斯克",
+    "マスク",
+    "머스크",
+    "elon musk quotes",
+    "馬斯克語錄",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "steve-jobs-quotes",
+   "titles": {
+    "en": "Steve Jobs Quotes",
+    "zh-Hant": "賈伯斯名言"
+   },
+   "description": "Sourced quote cards on work and design",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "steve jobs",
+    "賈伯斯",
+    "ジョブズ",
+    "잡스",
+    "steve jobs quotes",
+    "賈伯斯名言",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "naval-ravikant-quotes",
+   "titles": {
+    "en": "Naval Ravikant Quotes",
+    "zh-Hant": "納瓦爾語錄"
+   },
+   "description": "Sourced quote cards on wealth and happiness",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "naval ravikant",
+    "naval",
+    "納瓦爾",
+    "naval ravikant quotes",
+    "納瓦爾語錄",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "currency",
+   "titles": {
+    "en": "Currency Converter",
+    "zh-Hant": "匯率換算"
+   },
+   "description": "Converts across 20 currencies using cached rates",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "currency converter",
+    "exchange rate",
+    "匯率",
+    "匯率換算",
+    "貨幣換算",
+    "換匯",
+    "為替",
+    "為替レート",
+    "通貨換算",
+    "환율",
+    "환율 계산기",
+    "forex converter"
+   ]
+  },
+  {
+   "slug": "calendar-2027",
+   "titles": {
+    "en": "2027 Calendar & Public Holidays",
+    "zh-Hant": "2027 年月曆與各國國定假日"
+   },
+   "description": "Taiwan 2027 days off and long weekends",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "2027 calendar",
+    "2027 holidays",
+    "public holidays",
+    "國定假日",
+    "行事曆",
+    "月曆",
+    "連假",
+    "2027年月曆",
+    "祝日",
+    "カレンダー",
+    "공휴일",
+    "달력",
+    "2027 calendar & public holidays",
+    "2027 年月曆與各國國定假日"
+   ]
+  },
+  {
+   "slug": "mortgage",
+   "titles": {
+    "en": "Mortgage Calculator",
+    "zh-Hant": "房貸試算計算機"
+   },
+   "description": "Compares loan structures and total interest costs",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "mortgage",
+    "home loan",
+    "房貸",
+    "房屋貸款",
+    "貸款試算",
+    "住宅ローン",
+    "ローン計算",
+    "주택담보대출",
+    "대출 계산기",
+    "loan calculator",
+    "mortgage calculator",
+    "房貸試算計算機"
+   ]
+  },
+  {
+   "slug": "compound-interest",
+   "titles": {
+    "en": "Compound Interest & DCA Calculator",
+    "zh-Hant": "複利與定期定額試算"
+   },
+   "description": "Investment growth for lump sums and monthly contributions",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "compound interest",
+    "dca",
+    "dollar cost averaging",
+    "複利",
+    "定期定額",
+    "定投",
+    "複利計算",
+    "積立",
+    "積立シミュレーション",
+    "복리",
+    "적립식",
+    "compound interest & dca calculator",
+    "複利與定期定額試算"
+   ]
+  },
+  {
+   "slug": "image-converter",
+   "titles": {
+    "en": "Image Format Converter",
+    "zh-Hant": "圖片格式轉換器"
+   },
+   "description": "Converts JPG and PNG images between formats locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "image converter",
+    "image format",
+    "jpg to png",
+    "png to jpg",
+    "webp to jpg",
+    "heic",
+    "圖片格式轉換",
+    "圖片轉檔",
+    "轉jpg",
+    "轉png",
+    "画像変換",
+    "画像形式変換",
+    "이미지 변환",
+    "image format converter",
+    "圖片格式轉換器"
+   ]
+  },
+  {
+   "slug": "audio-converter",
+   "titles": {
+    "en": "Audio Format Converter",
+    "zh-Hant": "音檔格式轉換器"
+   },
+   "description": "Converts audio into several browser-supported formats",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "audio converter",
+    "mp3 converter",
+    "wav to mp3",
+    "m4a to mp3",
+    "音檔轉換",
+    "音訊格式轉換",
+    "mp3轉換",
+    "音声変換",
+    "오디오 변환",
+    "음원 변환",
+    "audio format converter",
+    "音檔格式轉換器"
+   ]
+  },
+  {
+   "slug": "image-to-svg",
+   "titles": {
+    "en": "Image to SVG",
+    "zh-Hant": "圖片轉 SVG"
+   },
+   "description": "Traces raster images into editable SVG paths",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "image to svg",
+    "png to svg",
+    "vectorize",
+    "vector trace",
+    "圖片轉svg",
+    "向量化",
+    "svg変換",
+    "벡터 변환",
+    "圖片轉 SVG"
+   ]
+  },
+  {
+   "slug": "bmi-tdee",
+   "titles": {
+    "en": "BMI & TDEE Calculator",
+    "zh-Hant": "BMI 與 TDEE 計算機"
+   },
+   "description": "BMI, BMR, TDEE and daily calorie estimates",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "bmi",
+    "tdee",
+    "bmr",
+    "body mass index",
+    "基礎代謝",
+    "身體質量指數",
+    "每日熱量消耗",
+    "肥満度",
+    "基礎代謝量",
+    "체질량지수",
+    "기초대사량",
+    "bmi & tdee calculator",
+    "BMI 與 TDEE 計算機"
+   ]
+  },
+  {
+   "slug": "food-nutrition",
+   "titles": {
+    "en": "Food Nutrition and Calorie Calculator",
+    "zh-Hant": "食物營養與卡路里計算機"
+   },
+   "description": "Nutrition totals based on grams eaten",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "food nutrition",
+    "calorie counter",
+    "nutrition facts",
+    "食物熱量",
+    "卡路里",
+    "營養成分",
+    "熱量計算",
+    "カロリー計算",
+    "栄養計算",
+    "칼로리 계산",
+    "영양성분",
+    "food nutrition and calorie calculator",
+    "食物營養與卡路里計算機"
+   ]
+  },
+  {
+   "slug": "tarot",
+   "titles": {
+    "en": "Online Tarot Reading",
+    "zh-Hant": "線上塔羅牌占卜"
+   },
+   "description": "Major Arcana readings in several spreads",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "tarot",
+    "tarot reading",
+    "塔羅",
+    "塔羅牌",
+    "塔羅占卜",
+    "タロット",
+    "타로",
+    "online tarot reading",
+    "線上塔羅牌占卜"
+   ]
+  },
+  {
+   "slug": "temple-lots",
+   "titles": {
+    "en": "Taiwan Temple Fortune Sticks & Moon Blocks",
+    "zh-Hant": "廟宇線上求籤與擲筊"
+   },
+   "description": "Simulated Taiwanese temple fortune lots and blocks",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "fortune sticks",
+    "kau cim",
+    "求籤",
+    "抽籤詩",
+    "籤詩",
+    "廟宇",
+    "おみくじ 台湾",
+    "점괘 막대",
+    "taiwan temple fortune sticks & moon blocks",
+    "廟宇線上求籤與擲筊"
+   ]
+  },
+  {
+   "slug": "moon-blocks",
+   "titles": {
+    "en": "Taiwanese Moon Block Toss",
+    "zh-Hant": "線上擲筊（擲杯）"
+   },
+   "description": "Virtual moon block toss with three outcomes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "moon blocks",
+    "jiaobei",
+    "poe divination",
+    "擲筊",
+    "擲杯",
+    "博杯",
+    "筊杯",
+    "taiwanese moon block toss",
+    "線上擲筊"
+   ]
+  },
+  {
+   "slug": "bazi",
+   "titles": {
+    "en": "BaZi Four Pillars Calculator",
+    "zh-Hant": "八字命理排盤"
+   },
+   "description": "Four Pillars chart with solar terms and elements",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "bazi",
+    "four pillars",
+    "八字",
+    "排盤",
+    "四柱",
+    "四柱推命",
+    "사주",
+    "사주팔자",
+    "bazi four pillars calculator",
+    "八字命理排盤"
+   ]
+  },
+  {
+   "slug": "ziwei",
+   "titles": {
+    "en": "Zi Wei Dou Shu Chart",
+    "zh-Hant": "紫微斗數命盤"
+   },
+   "description": "Zi Wei Dou Shu palace chart generator",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "zi wei dou shu",
+    "ziwei",
+    "紫微斗數",
+    "命盤",
+    "紫微",
+    "자미두수",
+    "zi wei dou shu chart",
+    "紫微斗數命盤"
+   ]
+  },
+  {
+   "slug": "iching",
+   "titles": {
+    "en": "I Ching 64-Hexagram Divination",
+    "zh-Hant": "易經六十四卦卜卦"
+   },
+   "description": "Three-coin I Ching divination with hexagram mapping",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "i ching",
+    "yijing",
+    "hexagram",
+    "易經",
+    "卜卦",
+    "六十四卦",
+    "卦象",
+    "易占",
+    "주역",
+    "i ching 64-hexagram divination",
+    "易經六十四卦卜卦"
+   ]
+  },
+  {
+   "slug": "astrology",
+   "titles": {
+    "en": "Western Astrology Natal Chart",
+    "zh-Hant": "西洋占星術本命盤"
+   },
+   "description": "Natal chart with planets, ascendant, aspects",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "natal chart",
+    "birth chart",
+    "astrology",
+    "星盤",
+    "本命盤",
+    "占星",
+    "出生星盤",
+    "ホロスコープ",
+    "占星術",
+    "출생 차트",
+    "점성술",
+    "western astrology natal chart",
+    "西洋占星術本命盤"
+   ]
+  },
+  {
+   "slug": "life-path",
+   "titles": {
+    "en": "Life Path Numerology Calculator",
+    "zh-Hant": "生命靈數計算機"
+   },
+   "description": "Life path number from birth date digits",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "life path number",
+    "numerology",
+    "生命靈數",
+    "數字命理",
+    "数秘術",
+    "수비학",
+    "life path numerology calculator",
+    "生命靈數計算機"
+   ]
+  },
+  {
+   "slug": "omikuji",
+   "titles": {
+    "en": "Japanese Shrine Omikuji",
+    "zh-Hant": "日本神社御神籤"
+   },
+   "description": "Virtual shrine fortune draw with themes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "omikuji",
+    "shrine fortune",
+    "御神籤",
+    "神社抽籤",
+    "おみくじ",
+    "오미쿠지",
+    "japanese shrine omikuji",
+    "日本神社御神籤"
+   ]
+  },
+  {
+   "slug": "horoscope",
+   "titles": {
+    "en": "12 Zodiac Horoscope",
+    "zh-Hant": "十二星座運勢占卜"
+   },
+   "description": "Daily, weekly, monthly zodiac scores with radar chart",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "horoscope",
+    "zodiac fortune",
+    "星座運勢",
+    "十二星座",
+    "運勢",
+    "星座占い",
+    "별자리 운세",
+    "12 zodiac horoscope",
+    "十二星座運勢占卜"
+   ]
+  },
+  {
+   "slug": "muse-invite-codes",
+   "titles": {
+    "en": "Muse Invite Codes",
+    "zh-Hant": "Muse 邀請碼分享"
+   },
+   "description": "Shared invite code board with posting limits",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "muse invite code",
+    "muse邀請碼",
+    "邀請碼",
+    "muse invite codes",
+    "Muse 邀請碼分享"
+   ]
+  },
+  {
+   "slug": "lottery-numbers",
+   "titles": {
+    "en": "Lottery Number Sampling Generator",
+    "zh-Hant": "樂透幸運號碼產生器"
+   },
+   "description": "Educational random draw demo, not for betting",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "lottery number generator",
+    "lotto numbers",
+    "樂透號碼",
+    "大樂透",
+    "威力彩",
+    "樂透選號",
+    "宝くじ 番号",
+    "ロト",
+    "로또 번호",
+    "lottery number sampling generator",
+    "樂透幸運號碼產生器"
+   ]
+  },
+  {
+   "slug": "calculator",
+   "titles": {
+    "en": "Standard Calculator",
+    "zh-Hant": "標準計算機"
+   },
+   "description": "Exact decimal calculator with memory and history",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "calculator",
+    "standard calculator",
+    "basic calculator",
+    "計算機",
+    "標準計算機",
+    "四則運算",
+    "電卓",
+    "계산기"
+   ]
+  },
+  {
+   "slug": "lucky-wheel",
+   "titles": {
+    "en": "Spin the Wheel Picker",
+    "zh-Hant": "幸運轉盤抽籤器"
+   },
+   "description": "Random wheel picker for custom or preset items",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "spin the wheel",
+    "wheel picker",
+    "random wheel",
+    "轉盤",
+    "幸運轉盤",
+    "輪盤抽籤",
+    "隨機轉盤",
+    "ルーレット",
+    "룰렛",
+    "돌림판",
+    "spin the wheel picker",
+    "幸運轉盤抽籤器"
+   ]
+  },
+  {
+   "slug": "pomodoro-timer",
+   "titles": {
+    "en": "Pomodoro Timer",
+    "zh-Hant": "線上番茄鐘"
+   },
+   "description": "Focus and break timer with stats tracking",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "pomodoro",
+    "focus timer",
+    "番茄鐘",
+    "番茄工作法",
+    "ポモドーロ",
+    "뽀모도로",
+    "pomodoro timer",
+    "線上番茄鐘"
+   ]
+  },
+  {
+   "slug": "countdown-timer",
+   "titles": {
+    "en": "Countdown Timer",
+    "zh-Hant": "線上倒數計時器"
+   },
+   "description": "Duration and target-date countdown with alarms",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "countdown timer",
+    "timer",
+    "倒數計時器",
+    "計時器",
+    "倒數計時",
+    "カウントダウンタイマー",
+    "タイマー",
+    "타이머",
+    "카운트다운 타이머",
+    "線上倒數計時器"
+   ]
+  },
+  {
+   "slug": "hourglass-timer",
+   "titles": {
+    "en": "Online Hourglass Timer",
+    "zh-Hant": "線上免費沙漏"
+   },
+   "description": "Animated sandglass timer with custom durations",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "hourglass",
+    "sand timer",
+    "sandglass",
+    "沙漏",
+    "砂時計",
+    "모래시계",
+    "online hourglass timer",
+    "線上免費沙漏"
+   ]
+  },
+  {
+   "slug": "raffle-draw",
+   "titles": {
+    "en": "Online Raffle & Lucky Draw",
+    "zh-Hant": "線上抽獎工具"
+   },
+   "description": "Random raffle winners with countdown and sounds",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "raffle",
+    "lucky draw",
+    "giveaway picker",
+    "prize draw",
+    "抽獎",
+    "抽獎工具",
+    "尾牙抽獎",
+    "抽選",
+    "抽選ツール",
+    "추첨",
+    "경품 추첨",
+    "online raffle & lucky draw",
+    "線上抽獎工具"
+   ]
+  },
+  {
+   "slug": "habit-tracker",
+   "titles": {
+    "en": "Task Check-in & Pie Progress Tracker",
+    "zh-Hant": "任務打卡與圓餅進度表"
+   },
+   "description": "Daily check-ins and pie progress charts",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "habit tracker",
+    "check-in tracker",
+    "daily check in",
+    "打卡",
+    "習慣追蹤",
+    "進度追蹤",
+    "習慣トラッカー",
+    "습관 트래커",
+    "task check-in & pie progress tracker",
+    "任務打卡與圓餅進度表"
+   ]
+  },
+  {
+   "slug": "age-workdays",
+   "titles": {
+    "en": "Age & Business Days Calculator",
+    "zh-Hant": "年齡與工作日計算機"
+   },
+   "description": "Exact age and workday counting",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "age calculator",
+    "business days",
+    "workdays",
+    "working days",
+    "年齡計算",
+    "工作日計算",
+    "實歲",
+    "營業日",
+    "年齢計算",
+    "営業日計算",
+    "나이 계산기",
+    "영업일",
+    "age & business days calculator",
+    "年齡與工作日計算機"
+   ]
+  },
+  {
+   "slug": "audio-track-separator",
+   "titles": {
+    "en": "Stereo Audio Track Separator",
+    "zh-Hant": "立體聲音軌分離"
+   },
+   "description": "Splits stereo into left-right or mid-side",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "stereo separator",
+    "left right channel",
+    "mid side",
+    "vocal remover",
+    "音軌分離",
+    "左右聲道",
+    "去人聲",
+    "音声分離",
+    "음원 분리",
+    "stereo audio track separator",
+    "立體聲音軌分離"
+   ]
+  },
+  {
+   "slug": "image-watermark",
+   "titles": {
+    "en": "Image Watermark",
+    "zh-Hant": "圖片加浮水印"
+   },
+   "description": "Adds text or logo watermark to images",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "image watermark",
+    "add watermark to photo",
+    "圖片浮水印",
+    "加浮水印",
+    "照片浮水印",
+    "透かし",
+    "画像透かし",
+    "워터마크",
+    "圖片加浮水印"
+   ]
+  },
+  {
+   "slug": "video-watermark",
+   "titles": {
+    "en": "Video Watermark",
+    "zh-Hant": "影片加浮水印"
+   },
+   "description": "Burns text or logo watermark into videos",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "video watermark",
+    "watermark video",
+    "影片浮水印",
+    "影片加浮水印",
+    "動画透かし",
+    "동영상 워터마크"
+   ]
+  },
+  {
+   "slug": "remove-image-background",
+   "titles": {
+    "en": "Remove Image Background to PNG",
+    "zh-Hant": "圖片去背 PNG"
+   },
+   "description": "Color-based background removal to transparent PNG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "remove background",
+    "background remover",
+    "transparent png",
+    "去背",
+    "去背景",
+    "透明背景",
+    "背景削除",
+    "背景透過",
+    "배경 제거",
+    "누끼",
+    "remove image background to png",
+    "圖片去背 PNG"
+   ]
+  },
+  {
+   "slug": "music-tempo-pitch",
+   "titles": {
+    "en": "Music BPM, Key, Tempo and Pitch",
+    "zh-Hant": "音樂 BPM 與調性分析、變速升降調"
+   },
+   "description": "Estimates BPM and key; adjusts tempo and pitch",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "bpm detector",
+    "key finder",
+    "tempo changer",
+    "pitch shifter",
+    "變速",
+    "升降調",
+    "調性分析",
+    "bpm",
+    "テンポ変更",
+    "キー変更",
+    "템포 변경",
+    "피치 변경",
+    "music bpm, key, tempo and pitch",
+    "音樂 BPM 與調性分析、變速升降調"
+   ]
+  },
+  {
+   "slug": "name-svg-avatar",
+   "titles": {
+    "en": "Name to Two-Tone SVG Avatar",
+    "zh-Hant": "名字生成雙色 SVG 頭像"
+   },
+   "description": "Generates geometric SVG avatars from names",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "avatar generator",
+    "svg avatar",
+    "initials avatar",
+    "頭像產生",
+    "頭像生成",
+    "アバター生成",
+    "아바타 생성",
+    "name to two-tone svg avatar",
+    "名字生成雙色 SVG 頭像"
+   ]
+  },
+  {
+   "slug": "pdf-redaction",
+   "titles": {
+    "en": "PDF Redaction Tool",
+    "zh-Hant": "PDF 塗黑遮罩工具"
+   },
+   "description": "Masks pages and exports a flattened PDF",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "pdf redaction",
+    "redact pdf",
+    "black out pdf",
+    "pdf塗黑",
+    "pdf遮罩",
+    "個資遮蔽",
+    "黒塗り",
+    "pdf 黒塗り",
+    "pdf 가리기",
+    "pdf redaction tool",
+    "PDF 塗黑遮罩工具"
+   ]
+  },
+  {
+   "slug": "white-noise",
+   "titles": {
+    "en": "White Noise and Nature Sounds",
+    "zh-Hant": "白噪音與自然環境音"
+   },
+   "description": "Looping nature and rain sound playback",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "white noise",
+    "rain sounds",
+    "nature sounds",
+    "白噪音",
+    "雨聲",
+    "自然音",
+    "ホワイトノイズ",
+    "環境音",
+    "백색소음",
+    "빗소리",
+    "white noise and nature sounds",
+    "白噪音與自然環境音"
+   ]
+  },
+  {
+   "slug": "flashcards",
+   "titles": {
+    "en": "Vocabulary Flashcards",
+    "zh-Hant": "單字複習卡"
+   },
+   "description": "Personal flashcards stored in your browser",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "flashcards",
+    "vocabulary cards",
+    "anki",
+    "單字卡",
+    "字卡",
+    "背單字",
+    "單字複習",
+    "単語カード",
+    "暗記カード",
+    "단어장",
+    "플래시카드",
+    "vocabulary flashcards",
+    "單字複習卡"
+   ]
+  },
+  {
+   "slug": "sky-lantern",
+   "titles": {
+    "en": "Release a Sky Lantern Online",
+    "zh-Hant": "線上放天燈"
+   },
+   "description": "Animated virtual lantern with a wish",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "sky lantern",
+    "天燈",
+    "放天燈",
+    "許願燈",
+    "ランタン",
+    "release a sky lantern online",
+    "線上放天燈"
+   ]
+  },
+  {
+   "slug": "word-counter",
+   "titles": {
+    "en": "Word & Character Counter",
+    "zh-Hant": "線上字數統計器"
+   },
+   "description": "Counts words, characters and reading time locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "word counter",
+    "character counter",
+    "word count",
+    "字數統計",
+    "字數計算",
+    "計算字數",
+    "文字數カウント",
+    "文字数",
+    "글자수 세기",
+    "word & character counter",
+    "線上字數統計器"
+   ]
+  },
+  {
+   "slug": "black-noise",
+   "titles": {
+    "en": "Black Noise and City Sound Effects",
+    "zh-Hant": "黑噪音與城市音效"
+   },
+   "description": "Plays siren and city sound effects",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "siren sound",
+    "city sound effects",
+    "黑噪音",
+    "城市音效",
+    "警笛",
+    "black noise and city sound effects",
+    "黑噪音與城市音效"
+   ]
+  },
+  {
+   "slug": "decibel-meter",
+   "titles": {
+    "en": "Online Decibel Meter",
+    "zh-Hant": "線上免費分貝測試儀"
+   },
+   "description": "Estimates real-time sound levels from microphone",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "decibel meter",
+    "sound level meter",
+    "noise meter",
+    "db meter",
+    "分貝",
+    "分貝計",
+    "噪音測量",
+    "騒音計",
+    "デシベル",
+    "데시벨",
+    "소음 측정",
+    "online decibel meter",
+    "線上免費分貝測試儀"
+   ]
+  },
+  {
+   "slug": "snake-game",
+   "titles": {
+    "en": "Snake Game",
+    "zh-Hant": "貪吃蛇遊戲"
+   },
+   "description": "Classic snake game with keys or swipes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "snake game",
+    "貪吃蛇",
+    "貪食蛇",
+    "スネークゲーム",
+    "뱀 게임",
+    "貪吃蛇遊戲"
+   ]
+  },
+  {
+   "slug": "whitespace-converter",
+   "titles": {
+    "en": "Whitespace & Line Break Converter",
+    "zh-Hant": "空白與換行轉換器"
+   },
+   "description": "Cleans whitespace, line breaks and delimiters",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "remove line breaks",
+    "whitespace remover",
+    "line break converter",
+    "去除換行",
+    "空白清除",
+    "換行轉換",
+    "改行削除",
+    "줄바꿈 제거",
+    "whitespace & line break converter",
+    "空白與換行轉換器"
+   ]
+  },
+  {
+   "slug": "air-shooter",
+   "titles": {
+    "en": "Starline Intercept - 2D Air Shooter",
+    "zh-Hant": "星際攔截｜2D 飛機射擊"
+   },
+   "description": "Arcade shooter with bosses and upgrades",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "shooter game",
+    "shoot em up",
+    "shmup",
+    "射擊遊戲",
+    "飛機射擊",
+    "シューティングゲーム",
+    "슈팅 게임",
+    "starline intercept - 2d air shooter",
+    "星際攔截｜2D 飛機射擊"
+   ]
+  },
+  {
+   "slug": "srt-to-text",
+   "titles": {
+    "en": "SRT Subtitle to Text Converter",
+    "zh-Hant": "SRT 字幕轉文字稿"
+   },
+   "description": "Converts subtitle files to clean text locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "srt to text",
+    "subtitle to text",
+    "srt converter",
+    "字幕轉文字",
+    "srt轉txt",
+    "字幕檔",
+    "字幕 テキスト変換",
+    "자막 텍스트 변환",
+    "srt subtitle to text converter",
+    "SRT 字幕轉文字稿"
+   ]
+  },
+  {
+   "slug": "audio-to-text",
+   "titles": {
+    "en": "Audio to Text Converter",
+    "zh-Hant": "音訊轉文字"
+   },
+   "description": "On-device speech-to-text using Whisper Tiny",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "speech to text",
+    "audio to text",
+    "transcribe audio",
+    "transcription",
+    "whisper",
+    "語音轉文字",
+    "音訊轉文字",
+    "逐字稿",
+    "聽打",
+    "文字起こし",
+    "音声認識",
+    "음성 텍스트 변환",
+    "받아쓰기",
+    "audio to text converter"
+   ]
+  },
+  {
+   "slug": "qr-code-generator",
+   "titles": {
+    "en": "QR Code Generator",
+    "zh-Hant": "QR Code 產生器"
+   },
+   "description": "Customizable QR codes as PNG or SVG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "qr code generator",
+    "qr generator",
+    "make qr code",
+    "產生qr code",
+    "qrcode產生",
+    "二維碼",
+    "二維碼生成",
+    "條碼qr",
+    "qrコード作成",
+    "qrコード生成",
+    "qr 코드 생성",
+    "QR Code 產生器"
+   ]
+  },
+  {
+   "slug": "led-marquee",
+   "titles": {
+    "en": "LED Marquee",
+    "zh-Hant": "LED 跑馬燈"
+   },
+   "description": "Scrolling LED-style text display",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "led marquee",
+    "scrolling text",
+    "led sign",
+    "跑馬燈",
+    "電子看板",
+    "字幕跑馬燈",
+    "電光掲示板",
+    "전광판",
+    "LED 跑馬燈"
+   ]
+  },
+  {
+   "slug": "scoreboard",
+   "titles": {
+    "en": "Match Scoreboard",
+    "zh-Hant": "比賽計分板"
+   },
+   "description": "Tap-to-score home and away scoreboard",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "scoreboard",
+    "score keeper",
+    "score counter",
+    "計分板",
+    "記分板",
+    "比分",
+    "スコアボード",
+    "점수판",
+    "match scoreboard",
+    "比賽計分板"
+   ]
+  },
+  {
+   "slug": "password-generator",
+   "titles": {
+    "en": "Strong Password Generator",
+    "zh-Hant": "高強度密碼產生器"
+   },
+   "description": "Secure passwords with entropy measurement",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "password generator",
+    "random password",
+    "strong password",
+    "密碼產生",
+    "密碼產生器",
+    "隨機密碼",
+    "強密碼",
+    "パスワード生成",
+    "비밀번호 생성",
+    "strong password generator",
+    "高強度密碼產生器"
+   ]
+  },
+  {
+   "slug": "pie-chart-maker",
+   "titles": {
+    "en": "Pie Chart Maker",
+    "zh-Hant": "圓餅圖製作工具"
+   },
+   "description": "Builds pie charts from category values",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "pie chart",
+    "donut chart",
+    "圓餅圖",
+    "圓形圖",
+    "円グラフ",
+    "원형 차트",
+    "파이 차트",
+    "pie chart maker",
+    "圓餅圖製作工具"
+   ]
+  },
+  {
+   "slug": "gantt-chart-maker",
+   "titles": {
+    "en": "Gantt Chart Maker",
+    "zh-Hant": "甘特圖製作工具"
+   },
+   "description": "Project timeline charts from task dates",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "gantt chart",
+    "project timeline",
+    "甘特圖",
+    "時程表",
+    "ガントチャート",
+    "간트 차트",
+    "gantt chart maker",
+    "甘特圖製作工具"
+   ]
+  },
+  {
+   "slug": "bar-chart-maker",
+   "titles": {
+    "en": "Bar Chart Maker",
+    "zh-Hant": "柱狀圖製作工具"
+   },
+   "description": "Grouped bar charts from category data",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "bar chart",
+    "column chart",
+    "長條圖",
+    "柱狀圖",
+    "直條圖",
+    "棒グラフ",
+    "막대 그래프",
+    "bar chart maker",
+    "柱狀圖製作工具"
+   ]
+  },
+  {
+   "slug": "line-chart-maker",
+   "titles": {
+    "en": "Line Chart Maker",
+    "zh-Hant": "折線圖製作工具"
+   },
+   "description": "Line charts for values across periods",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "line chart",
+    "line graph",
+    "折線圖",
+    "折れ線グラフ",
+    "꺾은선 그래프",
+    "line chart maker",
+    "折線圖製作工具"
+   ]
+  },
+  {
+   "slug": "heatmap-maker",
+   "titles": {
+    "en": "Heatmap Maker",
+    "zh-Hant": "熱力圖製作工具"
+   },
+   "description": "Color-coded grid heatmaps from numbers",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "heatmap",
+    "heat map",
+    "熱力圖",
+    "熱度圖",
+    "ヒートマップ",
+    "히트맵",
+    "heatmap maker",
+    "熱力圖製作工具"
+   ]
+  },
+  {
+   "slug": "scatter-plot-maker",
+   "titles": {
+    "en": "Scatter Plot Maker",
+    "zh-Hant": "點陣分布圖製作工具（散佈圖）"
+   },
+   "description": "Scatter plots from paired X and Y values",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "scatter plot",
+    "scatter chart",
+    "xy chart",
+    "散佈圖",
+    "散點圖",
+    "點陣分布圖",
+    "散布図",
+    "산점도",
+    "scatter plot maker",
+    "點陣分布圖製作工具"
+   ]
+  },
+  {
+   "slug": "url-codec",
+   "titles": {
+    "en": "URL Encode & Decode",
+    "zh-Hant": "URL 編碼／解碼工具"
+   },
+   "description": "Percent-encodes and decodes URLs locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "url encode",
+    "url decode",
+    "urlencode",
+    "percent encoding",
+    "query string parser",
+    "網址編碼",
+    "網址解碼",
+    "urlエンコード",
+    "url 인코딩",
+    "url encode & decode",
+    "URL 編碼／解碼工具"
+   ]
+  },
+  {
+   "slug": "bingo-game",
+   "titles": {
+    "en": "Bingo Game and Number Caller",
+    "zh-Hant": "賓果遊戲與開號"
+   },
+   "description": "Bingo caller and player card game",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "bingo",
+    "bingo caller",
+    "賓果",
+    "賓果遊戲",
+    "ビンゴ",
+    "빙고",
+    "bingo game and number caller",
+    "賓果遊戲與開號"
+   ]
+  },
+  {
+   "slug": "jwt-decoder",
+   "titles": {
+    "en": "JWT Payload Decoder",
+    "zh-Hant": "JWT Payload 解碼與驗證工具"
+   },
+   "description": "Decodes JWTs and verifies HMAC signatures locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "jwt decoder",
+    "jwt",
+    "json web token",
+    "解碼jwt",
+    "jwtデコード",
+    "jwt 디코더",
+    "jwt payload decoder",
+    "JWT Payload 解碼與驗證工具"
+   ]
+  },
+  {
+   "slug": "dice-roller",
+   "titles": {
+    "en": "Dice Roller Game",
+    "zh-Hant": "擲骰子遊戲"
+   },
+   "description": "Rolls one to six dice with history",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "dice roller",
+    "roll dice",
+    "擲骰子",
+    "骰子",
+    "サイコロ",
+    "주사위",
+    "dice roller game",
+    "擲骰子遊戲"
+   ]
+  },
+  {
+   "slug": "coin-flip",
+   "titles": {
+    "en": "Coin Flip Game",
+    "zh-Hant": "擲硬幣遊戲"
+   },
+   "description": "Random coin flips with running totals",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "coin flip",
+    "flip a coin",
+    "coin toss",
+    "擲硬幣",
+    "丟硬幣",
+    "コイントス",
+    "동전 던지기",
+    "coin flip game",
+    "擲硬幣遊戲"
+   ]
+  },
+  {
+   "slug": "ticket-countdown",
+   "titles": {
+    "en": "Ticket Sale Countdown",
+    "zh-Hant": "搶票倒數計時器"
+   },
+   "description": "Countdown with alerts before ticket sales",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "ticket sale countdown",
+    "搶票",
+    "搶票倒數",
+    "チケット発売 カウントダウン",
+    "티켓팅 카운트다운",
+    "搶票倒數計時器"
+   ]
+  },
+  {
+   "slug": "shopping-countdown",
+   "titles": {
+    "en": "Product Launch Countdown",
+    "zh-Hant": "搶購倒數計時器"
+   },
+   "description": "Countdown with alerts before product launches",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "flash sale countdown",
+    "product launch countdown",
+    "搶購倒數",
+    "開賣倒數",
+    "発売カウントダウン",
+    "搶購倒數計時器"
+   ]
+  },
+  {
+   "slug": "scientific-calculator",
+   "titles": {
+    "en": "Scientific & Engineering Calculator",
+    "zh-Hant": "工程計算機（工業／科學計算機）"
+   },
+   "description": "Scientific calculator with safe expression parsing",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "scientific calculator",
+    "engineering calculator",
+    "工程計算機",
+    "科學計算機",
+    "関数電卓",
+    "공학용 계산기",
+    "scientific & engineering calculator"
+   ]
+  },
+  {
+   "slug": "christmas-party-slots",
+   "titles": {
+    "en": "Christmas Party Slots",
+    "zh-Hant": "聖誕派對拉霸"
+   },
+   "description": "Holiday slot machine game with gift counter",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "slot machine",
+    "christmas game",
+    "拉霸",
+    "聖誕拉霸",
+    "交換禮物遊戲",
+    "スロット",
+    "슬롯머신",
+    "christmas party slots",
+    "聖誕派對拉霸"
+   ]
+  },
+  {
+   "slug": "lot-draw-game",
+   "titles": {
+    "en": "Draw Lots Game",
+    "zh-Hant": "抽籤遊戲"
+   },
+   "description": "Draws lots from a customizable pot",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "draw lots",
+    "lottery draw sticks",
+    "抽籤",
+    "抽籤遊戲",
+    "籤筒",
+    "くじ引き",
+    "제비뽑기",
+    "draw lots game"
+   ]
+  },
+  {
+   "slug": "markdown-editor",
+   "titles": {
+    "en": "Markdown Editor",
+    "zh-Hant": "Markdown 編輯器"
+   },
+   "description": "Markdown editor with preview and exports",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "markdown editor",
+    "markdown preview",
+    "md editor",
+    "markdown編輯器",
+    "マークダウンエディタ",
+    "마크다운 에디터",
+    "Markdown 編輯器"
+   ]
+  },
+  {
+   "slug": "stardust-maze",
+   "titles": {
+    "en": "Stardust Munch",
+    "zh-Hant": "星塵吞吞"
+   },
+   "description": "Maze game dodging pursuers while eating dots",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "maze game",
+    "pac-man style",
+    "迷宮遊戲",
+    "吃豆子",
+    "迷路ゲーム",
+    "미로 게임",
+    "stardust munch",
+    "星塵吞吞"
+   ]
+  },
+  {
+   "slug": "planning-poker",
+   "titles": {
+    "en": "Agile Planning Poker",
+    "zh-Hant": "敏捷開發估時卡"
+   },
+   "description": "Team estimation poker in shared rooms",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "planning poker",
+    "scrum poker",
+    "story points",
+    "估時卡",
+    "敏捷估算",
+    "プランニングポーカー",
+    "플래닝 포커",
+    "agile planning poker",
+    "敏捷開發估時卡"
+   ]
+  },
+  {
+   "slug": "emoji-copy",
+   "titles": {
+    "en": "Emoji Copy and Paste",
+    "zh-Hant": "Emoji 表情符號複製"
+   },
+   "description": "Browse, search and copy Unicode emoji",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "emoji copy",
+    "emoji picker",
+    "emoji list",
+    "表情符號",
+    "emoji複製",
+    "絵文字 コピー",
+    "이모지 복사",
+    "emoji copy and paste",
+    "Emoji 表情符號複製"
+   ]
+  },
+  {
+   "slug": "ip-monitor",
+   "titles": {
+    "en": "IP Checker & Change Monitor",
+    "zh-Hant": "IP 檢查與異動監控"
+   },
+   "description": "Monitors public IP with change alerts",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "what is my ip",
+    "public ip",
+    "ip checker",
+    "ip change",
+    "我的ip",
+    "查ip",
+    "ip查詢",
+    "ip確認",
+    "ip 확인",
+    "ip checker & change monitor",
+    "IP 檢查與異動監控"
+   ]
+  },
+  {
+   "slug": "symbol-copy",
+   "titles": {
+    "en": "Special Symbol Copy and Paste",
+    "zh-Hant": "特殊符號複製"
+   },
+   "description": "Copy arrows, math, currency and typography symbols",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "special symbols",
+    "symbol copy",
+    "arrow symbols",
+    "特殊符號",
+    "符號複製",
+    "記号 コピー",
+    "특수문자",
+    "special symbol copy and paste",
+    "特殊符號複製"
+   ]
+  },
+  {
+   "slug": "google-emoji-copy",
+   "titles": {
+    "en": "Google Emoji Copy and Paste"
+   },
+   "description": "Copy emoji previewed in Google's Noto font",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "noto emoji",
+    "google emoji",
+    "google emoji copy and paste"
+   ]
+  },
+  {
+   "slug": "twitter-symbol-copy",
+   "titles": {
+    "en": "Twitter Emoji and Symbol Copy"
+   },
+   "description": "Copy Twemoji-style emoji and social symbols",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "twemoji",
+    "twitter emoji",
+    "推特符號",
+    "twitter emoji and symbol copy"
+   ]
+  },
+  {
+   "slug": "random-group-generator",
+   "titles": {
+    "en": "Random Group Generator"
+   },
+   "description": "Splits names into balanced random groups",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "random group generator",
+    "team generator",
+    "split into groups",
+    "隨機分組",
+    "分組",
+    "分隊",
+    "チーム分け",
+    "グループ分け",
+    "조 편성",
+    "팀 나누기"
+   ]
+  },
+  {
+   "slug": "date-countdown",
+   "titles": {
+    "en": "Date Countdown"
+   },
+   "description": "Countdown to a chosen local date",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "days until",
+    "date countdown",
+    "days between dates",
+    "距離幾天",
+    "倒數日",
+    "日期倒數",
+    "日付カウントダウン",
+    "디데이",
+    "d-day"
+   ]
+  },
+  {
+   "slug": "image-size-generator",
+   "titles": {
+    "en": "Free Image Size Generator"
+   },
+   "description": "Placeholder images at custom sizes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "placeholder image",
+    "dummy image",
+    "佔位圖",
+    "預留位置圖片",
+    "ダミー画像",
+    "더미 이미지",
+    "free image size generator"
+   ]
+  },
+  {
+   "slug": "lucky-cat",
+   "titles": {
+    "en": "Online Lucky Cat"
+   },
+   "description": "Animated virtual maneki-neko with interactions",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "lucky cat",
+    "maneki neko",
+    "招財貓",
+    "招き猫",
+    "online lucky cat"
+   ]
+  },
+  {
+   "slug": "new-year-countdown",
+   "titles": {
+    "en": "New Year Countdown"
+   },
+   "description": "Countdown to next January 1 midnight",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "new year countdown",
+    "跨年倒數",
+    "新年倒數",
+    "新年カウントダウン",
+    "새해 카운트다운"
+   ]
+  },
+  {
+   "slug": "lunar-new-year-countdown",
+   "titles": {
+    "en": "Lunar New Year Countdown"
+   },
+   "description": "Countdown to lunar new year midnight",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "lunar new year countdown",
+    "chinese new year countdown",
+    "過年倒數",
+    "春節倒數",
+    "農曆新年倒數",
+    "설날 카운트다운"
+   ]
+  },
+  {
+   "slug": "money-tree",
+   "titles": {
+    "en": "Online Money Tree"
+   },
+   "description": "Animated virtual crystal money tree",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "money tree",
+    "搖錢樹",
+    "招財樹",
+    "金のなる木",
+    "online money tree"
+   ]
+  },
+  {
+   "slug": "lunar-almanac",
+   "titles": {
+    "en": "Traditional Lunar Almanac"
+   },
+   "description": "Lunar calendar with traditional activity guidance",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "lunar almanac",
+    "chinese almanac",
+    "農民曆",
+    "黃曆",
+    "宜忌",
+    "黄道吉日",
+    "六曜",
+    "traditional lunar almanac"
+   ]
+  },
+  {
+   "slug": "salt-lamp",
+   "titles": {
+    "en": "Online Salt Lamp"
+   },
+   "description": "Virtual Himalayan salt lamp with dimming",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "salt lamp",
+    "鹽燈",
+    "塩ランプ",
+    "online salt lamp"
+   ]
+  },
+  {
+   "slug": "amethyst-crystal",
+   "titles": {
+    "en": "Online Amethyst Crystal"
+   },
+   "description": "Interactive amethyst geode with light effects",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "amethyst",
+    "crystal",
+    "紫水晶",
+    "水晶洞",
+    "アメジスト",
+    "online amethyst crystal"
+   ]
+  },
+  {
+   "slug": "standby-clock",
+   "titles": {
+    "en": "Standby Clock and Calendar"
+   },
+   "description": "Full-screen clock and monthly calendar",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "desk clock",
+    "fullscreen clock",
+    "flip clock",
+    "桌面時鐘",
+    "全螢幕時鐘",
+    "時計表示",
+    "탁상 시계",
+    "standby clock and calendar"
+   ]
+  },
+  {
+   "slug": "image-crop",
+   "titles": {
+    "en": "Image Crop Tool"
+   },
+   "description": "Crops images and downloads as PNG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "crop image",
+    "image cropper",
+    "裁切圖片",
+    "圖片裁切",
+    "剪裁圖片",
+    "画像トリミング",
+    "이미지 자르기",
+    "image crop tool"
+   ]
+  },
+  {
+   "slug": "xbox-controller-test",
+   "titles": {
+    "en": "Xbox Controller Drift Tester"
+   },
+   "description": "Tests controller drift and inputs locally",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "controller tester",
+    "gamepad tester",
+    "joystick drift",
+    "手把測試",
+    "搖桿飄移",
+    "コントローラー テスト",
+    "컨트롤러 테스트",
+    "xbox controller drift tester"
+   ]
+  },
+  {
+   "slug": "image-rotate",
+   "titles": {
+    "en": "Image Rotation Tool"
+   },
+   "description": "Rotates images by 90 degrees or custom angle",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "rotate image",
+    "圖片旋轉",
+    "旋轉照片",
+    "画像回転",
+    "이미지 회전",
+    "image rotation tool"
+   ]
+  },
+  {
+   "slug": "wishing-well",
+   "titles": {
+    "en": "Online Wishing Well"
+   },
+   "description": "Virtual wishing well with coin animation",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "wishing well",
+    "許願池",
+    "願いの泉",
+    "online wishing well"
+   ]
+  },
+  {
+   "slug": "image-resize",
+   "titles": {
+    "en": "Image Resize Tool"
+   },
+   "description": "Resizes images to set dimensions",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "resize image",
+    "image resizer",
+    "圖片縮放",
+    "調整圖片大小",
+    "圖片調整大小",
+    "調整大小",
+    "縮圖",
+    "改尺寸",
+    "改圖片尺寸",
+    "画像リサイズ",
+    "이미지 크기 조정",
+    "image resize tool"
+   ]
+  },
+  {
+   "slug": "wealth-talisman",
+   "titles": {
+    "en": "Online Wealth Talisman"
+   },
+   "description": "Virtual prosperity talisman with PNG downloads",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "talisman",
+    "招財符",
+    "符咒",
+    "お守り",
+    "online wealth talisman"
+   ]
+  },
+  {
+   "slug": "fortune-spinner",
+   "titles": {
+    "en": "Online Fortune Spinner"
+   },
+   "description": "3D fortune wheel with spin physics",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "fortune spinner",
+    "運勢轉盤",
+    "財運轉盤",
+    "online fortune spinner"
+   ]
+  },
+  {
+   "slug": "image-compress",
+   "titles": {
+    "en": "Image File Compressor"
+   },
+   "description": "Compresses images as JPEG or WebP",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "compress image",
+    "image compressor",
+    "reduce image size",
+    "圖片壓縮",
+    "壓縮照片",
+    "画像圧縮",
+    "이미지 압축",
+    "image file compressor"
+   ]
+  },
+  {
+   "slug": "image-add-text",
+   "titles": {
+    "en": "Add Text to Image"
+   },
+   "description": "Adds styled text to images as PNG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "add text to image",
+    "text on photo",
+    "圖片加文字",
+    "照片加字",
+    "画像に文字入れ",
+    "이미지에 글자 넣기"
+   ]
+  },
+  {
+   "slug": "prayer-beads",
+   "titles": {
+    "en": "Online Prayer Beads"
+   },
+   "description": "Digital mala counter with bead presets",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "prayer beads",
+    "mala counter",
+    "念珠",
+    "佛珠",
+    "唸佛計數",
+    "数珠",
+    "염주",
+    "online prayer beads"
+   ]
+  },
+  {
+   "slug": "annual-leave",
+   "titles": {
+    "en": "Taiwan Annual Leave Calculator"
+   },
+   "description": "Taiwan annual leave days by service years",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "annual leave",
+    "paid leave days",
+    "特休",
+    "特休計算",
+    "年假",
+    "特別休假",
+    "有給休暇",
+    "연차 계산",
+    "taiwan annual leave calculator"
+   ]
+  },
+  {
+   "slug": "image-straighten",
+   "titles": {
+    "en": "Image Straighten Tool"
+   },
+   "description": "Levels photos with small angle adjustments",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "straighten photo",
+    "level image",
+    "圖片拉直",
+    "歪斜校正",
+    "傾き補正",
+    "image straighten tool"
+   ]
+  },
+  {
+   "slug": "image-privacy-blur",
+   "titles": {
+    "en": "Image Mosaic and Region Blur"
+   },
+   "description": "Pixelates or blurs selected image areas",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "blur image",
+    "pixelate",
+    "mosaic",
+    "censor photo",
+    "馬賽克",
+    "打碼",
+    "模糊處理",
+    "モザイク",
+    "ぼかし",
+    "모자이크",
+    "image mosaic and region blur"
+   ]
+  },
+  {
+   "slug": "overtime-pay",
+   "titles": {
+    "en": "Taiwan Overtime Pay Calculator"
+   },
+   "description": "Overtime pay example for a Taiwan salary",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "overtime pay",
+    "overtime calculator",
+    "加班費",
+    "加班費計算",
+    "残業代",
+    "야근 수당",
+    "초과근무 수당",
+    "taiwan overtime pay calculator"
+   ]
+  },
+  {
+   "slug": "image-warmth",
+   "titles": {
+    "en": "Image Color Temperature Tool"
+   },
+   "description": "Warms or cools photo colors",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "color temperature",
+    "photo warmth",
+    "色溫調整",
+    "色温",
+    "色温度",
+    "image color temperature tool"
+   ]
+  },
+  {
+   "slug": "taiwan-futures-pnl",
+   "titles": {
+    "en": "Taiwan Index Futures P&L Calculator"
+   },
+   "description": "Futures profit and loss including fees",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "futures profit calculator",
+    "futures pnl",
+    "期貨損益",
+    "台指期損益",
+    "大台小台",
+    "期貨計算",
+    "taiwan index futures p&l calculator"
+   ]
+  },
+  {
+   "slug": "ai-background-removal",
+   "titles": {
+    "en": "AI Background Removal and Brush"
+   },
+   "description": "On-device AI background removal with brushes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "ai background removal",
+    "ai remove background",
+    "ai去背",
+    "智慧去背",
+    "ai 背景削除",
+    "ai 배경 제거",
+    "ai background removal and brush"
+   ]
+  },
+  {
+   "slug": "position-size",
+   "titles": {
+    "en": "Position Size Calculator"
+   },
+   "description": "Position size from risk limits",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "position size calculator",
+    "position sizing",
+    "risk per trade",
+    "部位大小",
+    "倉位計算",
+    "資金控管",
+    "ポジションサイズ",
+    "포지션 사이즈"
+   ]
+  },
+  {
+   "slug": "tradingview-backtest-overlay",
+   "titles": {
+    "en": "TradingView Backtest Overlay"
+   },
+   "description": "Combines strategy trades into cumulative P&L curves",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "tradingview backtest",
+    "backtest equity curve",
+    "回測曲線",
+    "回測疊圖",
+    "バックテスト",
+    "tradingview backtest overlay"
+   ]
+  },
+  {
+   "slug": "vat-calculator",
+   "titles": {
+    "en": "VAT Calculator"
+   },
+   "description": "Adds or removes VAT from prices",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "vat calculator",
+    "sales tax",
+    "tax inclusive price",
+    "營業稅",
+    "含稅",
+    "未稅",
+    "消費稅",
+    "加值稅",
+    "消費税計算",
+    "부가세 계산"
+   ]
+  },
+  {
+   "slug": "income-tax-tw",
+   "titles": {
+    "en": "Taiwan Income Tax Estimator"
+   },
+   "description": "Estimates Taiwan comprehensive income tax",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "taiwan income tax",
+    "綜合所得稅",
+    "所得稅試算",
+    "報稅試算",
+    "綜所稅",
+    "taiwan income tax estimator"
+   ]
+  },
+  {
+   "slug": "labor-insurance-tw",
+   "titles": {
+    "en": "Taiwan Labor & Health Insurance Calculator"
+   },
+   "description": "Estimates take-home pay after insurance",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "labor insurance",
+    "health insurance premium",
+    "勞保",
+    "健保",
+    "勞健保",
+    "勞健保試算",
+    "實領薪資",
+    "실수령액",
+    "taiwan labor & health insurance calculator"
+   ]
+  },
+  {
+   "slug": "fire-calculator",
+   "titles": {
+    "en": "FIRE Retirement Age Calculator"
+   },
+   "description": "Estimates earliest retirement age",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "fire calculator",
+    "financial independence",
+    "early retirement",
+    "財務自由",
+    "提早退休",
+    "fire試算",
+    "退休試算",
+    "早期リタイア",
+    "조기 은퇴",
+    "fire retirement age calculator"
+   ]
+  },
+  {
+   "slug": "year-end-bonus-tax-tw",
+   "titles": {
+    "en": "Taiwan Year-End Bonus Calculator"
+   },
+   "description": "Bonus tax and supplementary premium estimate",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "year-end bonus tax",
+    "年終獎金",
+    "年終扣稅",
+    "二代健保補充保費",
+    "taiwan year-end bonus calculator"
+   ]
+  },
+  {
+   "slug": "split-bill",
+   "titles": {
+    "en": "Bill Splitter"
+   },
+   "description": "Splits expenses and shows who owes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "split bill",
+    "expense splitter",
+    "who owes",
+    "splitwise",
+    "分帳",
+    "拆帳",
+    "均分費用",
+    "割り勘",
+    "더치페이",
+    "n빵",
+    "bill splitter"
+   ]
+  },
+  {
+   "slug": "unit-price-compare",
+   "titles": {
+    "en": "Unit Price Comparison Calculator"
+   },
+   "description": "Compares prices per standard unit",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "unit price",
+    "price per unit",
+    "單價比較",
+    "比價",
+    "單位價格",
+    "単価比較",
+    "단가 비교",
+    "unit price comparison calculator"
+   ]
+  },
+  {
+   "slug": "discount-calculator",
+   "titles": {
+    "en": "Discount Calculator"
+   },
+   "description": "Computes final price after discounts",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "discount calculator",
+    "percent off",
+    "sale price",
+    "折扣計算",
+    "打折",
+    "幾折",
+    "割引計算",
+    "할인 계산"
+   ]
+  },
+  {
+   "slug": "stock-fee-tw",
+   "titles": {
+    "en": "Taiwan Stock Trading Fee Calculator"
+   },
+   "description": "Estimates Taiwan commission and transaction tax",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "stock trading fee",
+    "股票手續費",
+    "證交稅",
+    "交易成本 股票",
+    "台股手續費",
+    "taiwan stock trading fee calculator"
+   ]
+  },
+  {
+   "slug": "water-intake",
+   "titles": {
+    "en": "Daily Water Intake Calculator"
+   },
+   "description": "Estimates daily fluid needs by body weight",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "water intake",
+    "how much water",
+    "喝水量",
+    "每日飲水量",
+    "水分摂取量",
+    "하루 물 섭취량",
+    "daily water intake calculator"
+   ]
+  },
+  {
+   "slug": "sleep-cycle",
+   "titles": {
+    "en": "Sleep Cycle Calculator"
+   },
+   "description": "Suggests bedtimes and wake times by cycle",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "sleep cycle",
+    "bedtime calculator",
+    "wake up time",
+    "睡眠週期",
+    "幾點睡",
+    "睡眠計算",
+    "睡眠サイクル",
+    "수면 주기",
+    "sleep cycle calculator"
+   ]
+  },
+  {
+   "slug": "pace-calculator",
+   "titles": {
+    "en": "Running Pace Calculator"
+   },
+   "description": "Calculates pace, finish time and distance",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "running pace",
+    "pace calculator",
+    "marathon pace",
+    "配速",
+    "跑步配速",
+    "完賽時間",
+    "ペース計算",
+    "페이스 계산",
+    "running pace calculator"
+   ]
+  },
+  {
+   "slug": "time-zone-converter",
+   "titles": {
+    "en": "UTC Time Zone Converter & Meeting Planner"
+   },
+   "description": "Converts times across zones for meetings",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "time zone converter",
+    "timezone",
+    "meeting planner",
+    "時區轉換",
+    "時差",
+    "時差計算",
+    "タイムゾーン変換",
+    "시차 계산",
+    "utc time zone converter & meeting planner"
+   ]
+  },
+  {
+   "slug": "ping-converter",
+   "titles": {
+    "en": "Ping to Square Meter & Square Foot Converter"
+   },
+   "description": "Converts ping to square meters and feet",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "ping to square meter",
+    "坪數換算",
+    "坪換算",
+    "平方公尺",
+    "坪",
+    "坪数 換算",
+    "평수 계산",
+    "ping to square meter & square foot converter"
+   ]
+  },
+  {
+   "slug": "world-clock",
+   "titles": {
+    "en": "World Clock"
+   },
+   "description": "Current local time in world cities",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "world clock",
+    "current time in",
+    "世界時間",
+    "世界時鐘",
+    "各國時間",
+    "世界時計",
+    "세계 시계"
+   ]
+  },
+  {
+   "slug": "stopwatch",
+   "titles": {
+    "en": "Online Stopwatch with Laps and CSV Export"
+   },
+   "description": "Stopwatch with laps and CSV export",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "stopwatch",
+    "lap timer",
+    "碼錶",
+    "秒錶",
+    "碼表",
+    "ストップウォッチ",
+    "스톱워치",
+    "online stopwatch with laps and csv export"
+   ]
+  },
+  {
+   "slug": "random-number",
+   "titles": {
+    "en": "Random Number Generator"
+   },
+   "description": "Secure random numbers with optional no-repeats",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "random number generator",
+    "rng",
+    "random number",
+    "隨機數字",
+    "亂數產生",
+    "亂數",
+    "乱数",
+    "乱数生成",
+    "난수 생성"
+   ]
+  },
+  {
+   "slug": "barcode-generator",
+   "titles": {
+    "en": "Barcode Generator (Code 128, EAN-13, UPC-A)"
+   },
+   "description": "Generates Code 128, EAN and UPC barcodes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "barcode generator",
+    "ean-13",
+    "upc",
+    "code 128",
+    "條碼產生",
+    "條碼",
+    "バーコード作成",
+    "바코드 생성"
+   ]
+  },
+  {
+   "slug": "qr-code-scanner",
+   "titles": {
+    "en": "QR Code Scanner"
+   },
+   "description": "Scans QR codes from camera or image",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "qr scanner",
+    "qr reader",
+    "scan qr code",
+    "掃qr",
+    "qr掃描",
+    "qrコード 読み取り",
+    "qr 코드 스캔",
+    "qr code scanner"
+   ]
+  },
+  {
+   "slug": "exif-viewer",
+   "titles": {
+    "en": "EXIF Viewer and Remover"
+   },
+   "description": "Views and removes photo metadata, including GPS",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "exif viewer",
+    "remove exif",
+    "photo metadata",
+    "gps metadata",
+    "照片資訊",
+    "exif",
+    "移除定位",
+    "位置情報 削除",
+    "사진 메타데이터",
+    "exif viewer and remover"
+   ]
+  },
+  {
+   "slug": "image-to-pdf",
+   "titles": {
+    "en": "Image to PDF Converter"
+   },
+   "description": "Converts JPG and PNG images into PDF",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "image to pdf",
+    "jpg to pdf",
+    "png to pdf",
+    "圖片轉pdf",
+    "照片轉pdf",
+    "画像 pdf変換",
+    "이미지 pdf 변환",
+    "image to pdf converter"
+   ]
+  },
+  {
+   "slug": "pdf-merge",
+   "titles": {
+    "en": "Merge PDF Files"
+   },
+   "description": "Merges PDFs locally without rasterizing pages",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "merge pdf",
+    "combine pdf",
+    "pdf merger",
+    "pdf合併",
+    "合併pdf",
+    "pdf結合",
+    "pdf 합치기",
+    "merge pdf files"
+   ]
+  },
+  {
+   "slug": "pdf-split",
+   "titles": {
+    "en": "Split PDF and Extract Pages"
+   },
+   "description": "Splits PDFs and extracts chosen page ranges",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "split pdf",
+    "extract pdf pages",
+    "pdf分割",
+    "拆分pdf",
+    "pdf 擷取頁面",
+    "pdf 分割",
+    "pdf 나누기",
+    "split pdf and extract pages"
+   ]
+  },
+  {
+   "slug": "pdf-to-image",
+   "titles": {
+    "en": "PDF to Image Converter"
+   },
+   "description": "Converts PDF pages to PNG or JPG",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "pdf to image",
+    "pdf to jpg",
+    "pdf to png",
+    "pdf轉圖片",
+    "pdf轉jpg",
+    "pdf 画像変換",
+    "pdf 이미지 변환",
+    "pdf to image converter"
+   ]
+  },
+  {
+   "slug": "image-ocr",
+   "titles": {
+    "en": "Image to Text (OCR)"
+   },
+   "description": "Extracts text from images using OCR",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "ocr",
+    "image to text",
+    "extract text from image",
+    "圖片轉文字",
+    "文字辨識",
+    "圖片文字辨識",
+    "画像 文字認識",
+    "이미지 텍스트 추출"
+   ]
+  },
+  {
+   "slug": "metronome",
+   "titles": {
+    "en": "Online Metronome with Tap Tempo"
+   },
+   "description": "Metronome with tap tempo and bar accents",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "metronome",
+    "節拍器",
+    "メトロノーム",
+    "메트로놈",
+    "online metronome with tap tempo"
+   ]
+  },
+  {
+   "slug": "instrument-tuner",
+   "titles": {
+    "en": "Online Tuner for Guitar, Ukulele, Bass and Violin"
+   },
+   "description": "Instrument tuner with cents and reference pitch",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "guitar tuner",
+    "ukulele tuner",
+    "tuner",
+    "調音器",
+    "吉他調音",
+    "チューナー",
+    "튜너",
+    "조율기",
+    "online tuner for guitar, ukulele, bass and violin"
+   ]
+  },
+  {
+   "slug": "zodiac-age-chart",
+   "titles": {
+    "en": "Chinese Zodiac Age Chart and Calculator"
+   },
+   "description": "Chinese zodiac sign by birth and lunar year",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "chinese zodiac",
+    "zodiac age chart",
+    "生肖",
+    "生肖年齡",
+    "生肖對照表",
+    "干支",
+    "띠 계산",
+    "chinese zodiac age chart and calculator"
+   ]
+  },
+  {
+   "slug": "lunar-solar-converter",
+   "titles": {
+    "en": "Lunar to Solar Calendar Converter"
+   },
+   "description": "Converts lunar and solar calendar dates",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "lunar to solar",
+    "lunar calendar converter",
+    "農曆轉國曆",
+    "國曆轉農曆",
+    "農曆換算",
+    "旧暦 変換",
+    "음력 양력 변환",
+    "lunar to solar calendar converter"
+   ]
+  },
+  {
+   "slug": "secret-santa",
+   "titles": {
+    "en": "Secret Santa Generator"
+   },
+   "description": "Encrypted private Secret Santa draw links",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "secret santa",
+    "gift exchange draw",
+    "交換禮物",
+    "交換禮物抽籤",
+    "聖誕交換",
+    "プレゼント交換",
+    "마니또",
+    "secret santa generator"
+   ]
+  },
+  {
+   "slug": "typing-test",
+   "titles": {
+    "en": "Typing Speed Test"
+   },
+   "description": "Measures typing speed and accuracy",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "typing test",
+    "typing speed",
+    "wpm test",
+    "打字速度",
+    "打字測驗",
+    "タイピング速度",
+    "타자 연습",
+    "타자 속도",
+    "typing speed test"
+   ]
+  },
+  {
+   "slug": "reaction-time",
+   "titles": {
+    "en": "Reaction Time Test"
+   },
+   "description": "Measures visual reaction time over five rounds",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "reaction time test",
+    "reflex test",
+    "反應時間",
+    "反應速度測試",
+    "反応速度",
+    "반응 속도 테스트"
+   ]
+  },
+  {
+   "slug": "sudoku",
+   "titles": {
+    "en": "Sudoku"
+   },
+   "description": "Sudoku in four levels with hints",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "sudoku",
+    "數獨",
+    "数独",
+    "스도쿠"
+   ]
+  },
+  {
+   "slug": "case-converter",
+   "titles": {
+    "en": "Case Converter"
+   },
+   "description": "Converts text between title, snake and other cases",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "case converter",
+    "uppercase",
+    "lowercase",
+    "camelcase",
+    "snake_case",
+    "title case",
+    "大小寫轉換",
+    "大寫轉小寫",
+    "大文字小文字変換",
+    "대소문자 변환"
+   ]
+  },
+  {
+   "slug": "tilt-maze",
+   "titles": {
+    "en": "Tilt Ball Maze"
+   },
+   "description": "Tilt-controlled steel ball maze game",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en"
+   ],
+   "keywords": [
+    "tilt maze",
+    "ball maze",
+    "重力迷宮",
+    "傾斜迷宮",
+    "傾き迷路",
+    "tilt ball maze"
+   ]
+  },
+  {
+   "slug": "text-diff",
+   "titles": {
+    "en": "Text Diff Checker"
+   },
+   "description": "Compares two texts by line, word or character",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "text diff",
+    "diff checker",
+    "compare text",
+    "文字比對",
+    "文本比較",
+    "差異比對",
+    "テキスト比較",
+    "差分",
+    "텍스트 비교",
+    "text diff checker"
+   ]
+  },
+  {
+   "slug": "chinese-converter",
+   "titles": {
+    "en": "Traditional / Simplified Chinese Converter"
+   },
+   "description": "Converts Chinese scripts and regional vocabulary",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "traditional to simplified",
+    "simplified to traditional",
+    "繁簡轉換",
+    "簡繁轉換",
+    "繁體轉簡體",
+    "簡體轉繁體",
+    "繁体字 簡体字 変換",
+    "번체 간체 변환",
+    "traditional / simplified chinese converter"
+   ]
+  },
+  {
+   "slug": "text-to-speech",
+   "titles": {
+    "en": "Text to Speech"
+   },
+   "description": "Reads text aloud with browser voices",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "text to speech",
+    "tts",
+    "read aloud",
+    "文字轉語音",
+    "朗讀",
+    "唸稿",
+    "音声読み上げ",
+    "읽어주기",
+    "텍스트 음성 변환"
+   ]
+  },
+  {
+   "slug": "fancy-text",
+   "titles": {
+    "en": "Fancy Text Generator"
+   },
+   "description": "Converts letters into Unicode decorative styles",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "fancy text",
+    "fancy fonts",
+    "instagram fonts",
+    "unicode fonts",
+    "花式字體",
+    "特殊字體",
+    "ig字體",
+    "装飾文字",
+    "특수 폰트",
+    "fancy text generator"
+   ]
+  },
+  {
+   "slug": "json-formatter",
+   "titles": {
+    "en": "JSON Formatter & Validator"
+   },
+   "description": "Formats and validates JSON with plain explanations",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "json formatter",
+    "json validator",
+    "json beautifier",
+    "pretty print json",
+    "json格式化",
+    "json驗證",
+    "json整形",
+    "json 포맷터",
+    "json formatter & validator"
+   ]
+  },
+  {
+   "slug": "base64-codec",
+   "titles": {
+    "en": "Base64 Encode & Decode"
+   },
+   "description": "Encodes and decodes text, images and files",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "base64",
+    "base64 encode",
+    "base64 decode",
+    "base64編碼",
+    "base64エンコード",
+    "base64 인코딩",
+    "base64 encode & decode"
+   ]
+  },
+  {
+   "slug": "hash-generator",
+   "titles": {
+    "en": "Hash Generator (MD5, SHA-256, SHA-512, HMAC)"
+   },
+   "description": "Generates MD5, SHA and HMAC hashes",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "hash generator",
+    "md5",
+    "sha256",
+    "sha-256",
+    "sha1",
+    "hmac",
+    "雜湊",
+    "哈希",
+    "ハッシュ生成",
+    "해시 생성"
+   ]
+  },
+  {
+   "slug": "regex-tester",
+   "titles": {
+    "en": "Regex Tester"
+   },
+   "description": "Live regex matching, groups and replacement",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "regex tester",
+    "regular expression",
+    "regex",
+    "正規表達式",
+    "正規表示式",
+    "正则",
+    "正規表現",
+    "정규식"
+   ]
+  },
+  {
+   "slug": "cron-expression",
+   "titles": {
+    "en": "Cron Expression Parser"
+   },
+   "description": "Explains cron schedules and shows next runs",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "cron expression",
+    "cron parser",
+    "crontab",
+    "cron 表達式",
+    "cron 式",
+    "크론 표현식",
+    "cron expression parser"
+   ]
+  },
+  {
+   "slug": "unix-timestamp",
+   "titles": {
+    "en": "Unix Timestamp Converter"
+   },
+   "description": "Converts Unix seconds and milliseconds to dates",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "unix timestamp",
+    "epoch converter",
+    "epoch time",
+    "時間戳",
+    "時間戳轉換",
+    "タイムスタンプ変換",
+    "유닉스 타임스탬프",
+    "unix timestamp converter"
+   ]
+  },
+  {
+   "slug": "color-converter",
+   "titles": {
+    "en": "Color Converter & Contrast Checker"
+   },
+   "description": "Converts colors and checks WCAG contrast",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "color converter",
+    "hex to rgb",
+    "rgb to hex",
+    "contrast checker",
+    "wcag contrast",
+    "色碼轉換",
+    "色碼",
+    "顏色對比",
+    "カラーコード変換",
+    "색상 코드 변환",
+    "color converter & contrast checker"
+   ]
+  },
+  {
+   "slug": "keyboard-tester",
+   "titles": {
+    "en": "Online Keyboard Tester"
+   },
+   "description": "Detects key presses to find keyboard faults",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "keyboard tester",
+    "key test",
+    "鍵盤測試",
+    "按鍵測試",
+    "キーボードテスト",
+    "키보드 테스트",
+    "online keyboard tester"
+   ]
+  },
+  {
+   "slug": "favicon-generator",
+   "titles": {
+    "en": "Favicon & Web Icon Generator"
+   },
+   "description": "Generates favicons and app icons with HTML tags",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "favicon generator",
+    "favicon",
+    "apple touch icon",
+    "網站圖示",
+    "ファビコン作成",
+    "파비콘",
+    "favicon & web icon generator"
+   ]
+  },
+  {
+   "slug": "length-converter",
+   "titles": {
+    "en": "Length Converter"
+   },
+   "description": "Converts chi, shaku, metric and imperial lengths",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "length converter",
+    "cm to inch",
+    "inch to cm",
+    "feet to cm",
+    "長度換算",
+    "台尺",
+    "公分英吋",
+    "長さ換算",
+    "길이 변환"
+   ]
+  },
+  {
+   "slug": "sutra-copying",
+   "titles": {
+    "en": "Online Sutra Copying"
+   },
+   "description": "Heart Sutra tracing for mindful copying",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "sutra copying",
+    "heart sutra",
+    "抄經",
+    "心經",
+    "写経",
+    "사경",
+    "online sutra copying"
+   ]
+  },
+  {
+   "slug": "volume-converter",
+   "titles": {
+    "en": "Volume Converter"
+   },
+   "description": "Converts liters, gallons, cups and cai",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "volume converter",
+    "liters to gallons",
+    "cups to ml",
+    "容量換算",
+    "體積換算",
+    "公升",
+    "容量換算 単位",
+    "부피 변환"
+   ]
+  },
+  {
+   "slug": "incense-offering",
+   "titles": {
+    "en": "Online Incense Offering"
+   },
+   "description": "Virtual incense ritual for reflection",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "incense",
+    "light incense",
+    "線上上香",
+    "上香",
+    "拜拜",
+    "お線香",
+    "online incense offering"
+   ]
+  },
+  {
+   "slug": "weight-converter",
+   "titles": {
+    "en": "Weight Converter"
+   },
+   "description": "Converts jin, liang, kilograms and pounds",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "weight converter",
+    "kg to lbs",
+    "lbs to kg",
+    "重量換算",
+    "台斤",
+    "公斤磅",
+    "斤兩",
+    "重さ換算",
+    "무게 변환"
+   ]
+  },
+  {
+   "slug": "invoice-lottery-tw",
+   "titles": {
+    "en": "Taiwan Receipt Lottery Checker"
+   },
+   "description": "Explains Taiwan invoice lottery prize amounts",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "receipt lottery",
+    "uniform invoice",
+    "統一發票",
+    "發票對獎",
+    "對獎",
+    "taiwan receipt lottery checker"
+   ]
+  },
+  {
+   "slug": "good-morning-image",
+   "titles": {
+    "en": "Good Morning Image Maker"
+   },
+   "description": "Creates greeting images with custom text",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "good morning image",
+    "greeting card image",
+    "早安圖",
+    "長輩圖",
+    "おはよう画像",
+    "아침 인사 이미지",
+    "good morning image maker"
+   ]
+  },
+  {
+   "slug": "taiwan-surf-waves",
+   "titles": {
+    "en": "Taiwan Surf Report"
+   },
+   "description": "Wave, period and wind data by Taiwan spot",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "surf report",
+    "wave height",
+    "浪況",
+    "衝浪",
+    "浪高",
+    "波情報",
+    "taiwan surf report"
+   ]
+  },
+  {
+   "slug": "confession-room",
+   "titles": {
+    "en": "Online Confession Room"
+   },
+   "description": "Write a message and watch it burn",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "confession",
+    "burn message",
+    "告解",
+    "懺悔",
+    "燒掉訊息",
+    "懺悔室",
+    "online confession room"
+   ]
+  },
+  {
+   "slug": "online-chapel",
+   "titles": {
+    "en": "Online Chapel"
+   },
+   "description": "Virtual chapel with candles and daily verse",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "online chapel",
+    "light a candle",
+    "線上禮拜堂",
+    "點蠟燭",
+    "祈禱"
+   ]
+  },
+  {
+   "slug": "screen-smash",
+   "titles": {
+    "en": "Smash Your Screen"
+   },
+   "description": "Stress-relief game breaking a canvas screen",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "smash screen",
+    "stress relief game",
+    "砸螢幕",
+    "紓壓遊戲",
+    "解壓",
+    "ストレス解消",
+    "smash your screen"
+   ]
+  },
+  {
+   "slug": "image-to-led",
+   "titles": {
+    "en": "Image to LED Sign"
+   },
+   "description": "Turns images into scrolling LED dot displays",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "image to led",
+    "led matrix image",
+    "圖片轉led",
+    "ledボード",
+    "image to led sign"
+   ]
+  },
+  {
+   "slug": "reincarnation-lottery",
+   "titles": {
+    "en": "Reincarnation Lottery"
+   },
+   "description": "Random country draw weighted by birth counts",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "reincarnation",
+    "where would you be born",
+    "投胎",
+    "轉世",
+    "投胎模擬",
+    "reincarnation lottery"
+   ]
+  },
+  {
+   "slug": "labor-pension-age-tw",
+   "titles": {
+    "en": "Taiwan Labor Pension: Claim Early or Late?"
+   },
+   "description": "Compares labor pension formulas and claim ages",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "labor pension claim age",
+    "勞保年金",
+    "提前請領",
+    "延後請領",
+    "老年年金",
+    "taiwan labor pension: claim early or late?"
+   ]
+  },
+  {
+   "slug": "two-strangers-finder",
+   "titles": {
+    "en": "Two Strangers Reconnect Board"
+   },
+   "description": "Unofficial board for reconnecting with strangers",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "missed connection",
+    "find a stranger",
+    "尋人",
+    "斷線尋人",
+    "尋找陌生人",
+    "two strangers reconnect board"
+   ]
+  },
+  {
+   "slug": "utc-offset-clock",
+   "titles": {
+    "en": "Current Time in Every UTC Offset"
+   },
+   "description": "Live time for 40 UTC offsets",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "utc offset",
+    "utc time now",
+    "utc 時間",
+    "各時區時間",
+    "current time in every utc offset"
+   ]
+  },
+  {
+   "slug": "expiry-heatmap",
+   "titles": {
+    "en": "Expiry Date Heatmap and Renewal Tracker"
+   },
+   "description": "Tracks expiry dates with urgency color tiles",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "expiry tracker",
+    "expiration date tracker",
+    "renewal reminder",
+    "到期日",
+    "到期追蹤",
+    "有效期限",
+    "期限管理",
+    "만료일 관리",
+    "expiry date heatmap and renewal tracker"
+   ]
+  },
+  {
+   "slug": "depreciation",
+   "titles": {
+    "en": "Depreciation Calculator"
+   },
+   "description": "Three depreciation methods with yearly schedules",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "depreciation",
+    "straight line depreciation",
+    "折舊",
+    "折舊計算",
+    "減價償却",
+    "감가상각",
+    "depreciation calculator"
+   ]
+  },
+  {
+   "slug": "car-ownership-cost",
+   "titles": {
+    "en": "Taiwan Car Ownership Cost Calculator"
+   },
+   "description": "Estimates yearly and monthly car ownership costs",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "car ownership cost",
+    "cost of owning a car",
+    "養車費用",
+    "養車成本",
+    "車子花費",
+    "車の維持費",
+    "taiwan car ownership cost calculator"
+   ]
+  },
+  {
+   "slug": "labor-pension-tw",
+   "titles": {
+    "en": "Taiwan Labor Pension Contribution Calculator"
+   },
+   "description": "Estimates labor pension contributions by wage grade",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "labor pension contribution",
+    "勞退",
+    "勞工退休金",
+    "勞退提撥",
+    "自提6%",
+    "taiwan labor pension contribution calculator"
+   ]
+  },
+  {
+   "slug": "loan-prepayment",
+   "titles": {
+    "en": "Loan Prepayment Calculator"
+   },
+   "description": "Compares shorter term or lower payment savings",
+   "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "loan prepayment",
+    "extra payment",
+    "提前還款",
+    "提前清償",
+    "繰り上げ返済",
+    "중도상환",
+    "loan prepayment calculator"
+   ]
+  },
+  {
+   "slug": "installment-apr",
+   "titles": {
+    "en": "Installment APR & EAR Calculator"
+   },
+   "description": "Calculates true installment APR and EAR",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "installment apr",
+    "effective interest rate",
+    "ear",
+    "分期利率",
+    "實質利率",
+    "分期付款利率",
+    "実質年率",
+    "실질 이자율",
+    "installment apr & ear calculator"
+   ]
+  },
+  {
+   "slug": "inflation-calculator",
+   "titles": {
+    "en": "Inflation Purchasing Power Calculator"
+   },
+   "description": "Shows real value and future cost of money",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "inflation calculator",
+    "purchasing power",
+    "通膨",
+    "通貨膨脹",
+    "購買力",
+    "インフレ計算",
+    "인플레이션 계산",
+    "inflation purchasing power calculator"
+   ]
+  },
+  {
+   "slug": "savings-goal",
+   "titles": {
+    "en": "Savings Goal Calculator"
+   },
+   "description": "Monthly savings needed to reach a target",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "savings goal",
+    "how much to save",
+    "存錢目標",
+    "儲蓄目標",
+    "存錢計畫",
+    "貯金目標",
+    "저축 목표",
+    "savings goal calculator"
+   ]
+  },
+  {
+   "slug": "tip-calculator",
+   "titles": {
+    "en": "Tip Calculator & Bill Splitter"
+   },
+   "description": "Calculates tip and per-person share",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "tip calculator",
+    "gratuity",
+    "小費計算",
+    "小費",
+    "チップ計算",
+    "팁 계산",
+    "tip calculator & bill splitter"
+   ]
+  },
+  {
+   "slug": "rent-vs-buy",
+   "titles": {
+    "en": "Rent vs. Buy Calculator"
+   },
+   "description": "Compares net worth of renting versus buying",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "rent vs buy",
+    "rent or buy",
+    "租屋還是買房",
+    "租房買房",
+    "租買比較",
+    "賃貸 購入 比較",
+    "전세 매매 비교",
+    "rent vs. buy calculator"
+   ]
+  },
+  {
+   "slug": "dividend-yield-tw",
+   "titles": {
+    "en": "Taiwan Stock Dividend Yield & NHI Calculator"
+   },
+   "description": "Dividend yield and supplementary premium estimate",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "dividend yield",
+    "殖利率",
+    "股息",
+    "股利",
+    "配當利回り",
+    "배당 수익률",
+    "taiwan stock dividend yield & nhi calculator"
+   ]
+  },
+  {
+   "slug": "freelancer-rate",
+   "titles": {
+    "en": "Freelancer Rate & Project Quote Calculator"
+   },
+   "description": "Hourly rate from an after-tax income target",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "freelance rate",
+    "hourly rate calculator",
+    "project quote",
+    "接案報價",
+    "時薪計算",
+    "接案",
+    "フリーランス 単価",
+    "프리랜서 단가",
+    "freelancer rate & project quote calculator"
+   ]
+  },
+  {
+   "slug": "break-even",
+   "titles": {
+    "en": "Break-Even Analysis & Chart Calculator"
+   },
+   "description": "Break-even units and revenue with chart",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "break even",
+    "breakeven point",
+    "損益平衡",
+    "損益兩平",
+    "損益分岐点",
+    "손익분기점",
+    "break-even analysis & chart calculator"
+   ]
+  },
+  {
+   "slug": "loan-comparison",
+   "titles": {
+    "en": "Loan Comparison Calculator"
+   },
+   "description": "Compares total cost of 2-4 loans",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "loan comparison",
+    "compare loans",
+    "貸款比較",
+    "比較貸款",
+    "ローン比較",
+    "대출 비교",
+    "loan comparison calculator"
+   ]
+  },
+  {
+   "slug": "due-date",
+   "titles": {
+    "en": "Pregnancy Due Date & Week Calculator"
+   },
+   "description": "Estimates due date from last period",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "due date calculator",
+    "pregnancy calculator",
+    "預產期",
+    "懷孕週數",
+    "出産予定日",
+    "출산 예정일",
+    "pregnancy due date & week calculator"
+   ]
+  },
+  {
+   "slug": "body-fat",
+   "titles": {
+    "en": "Body Fat Percentage Calculator"
+   },
+   "description": "Body fat estimate using tape measurements",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "body fat percentage",
+    "body fat calculator",
+    "體脂率",
+    "體脂肪",
+    "体脂肪率",
+    "체지방률",
+    "body fat percentage calculator"
+   ]
+  },
+  {
+   "slug": "heart-rate-zones",
+   "titles": {
+    "en": "Heart Rate Zones Calculator"
+   },
+   "description": "Z1-Z5 zones by two calculation methods",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "heart rate zones",
+    "karvonen",
+    "max heart rate",
+    "心率區間",
+    "最大心率",
+    "心拍ゾーン",
+    "심박수 구간",
+    "heart rate zones calculator"
+   ]
+  },
+  {
+   "slug": "calorie-burn",
+   "titles": {
+    "en": "Calories Burned Calculator"
+   },
+   "description": "Calories burned estimated from MET values",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "calories burned",
+    "met calculator",
+    "消耗熱量",
+    "運動消耗",
+    "消費カロリー",
+    "소모 칼로리",
+    "calories burned calculator"
+   ]
+  },
+  {
+   "slug": "breathing-exercise",
+   "titles": {
+    "en": "Guided Breathing Exercise"
+   },
+   "description": "Box, 4-7-8 and coherent breathing guides",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "breathing exercise",
+    "box breathing",
+    "4-7-8 breathing",
+    "呼吸練習",
+    "深呼吸",
+    "呼吸法",
+    "호흡 운동",
+    "guided breathing exercise"
+   ]
+  },
+  {
+   "slug": "macro-calculator",
+   "titles": {
+    "en": "Macro Calculator"
+   },
+   "description": "Converts calorie target into macronutrient grams",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "macro calculator",
+    "macros",
+    "protein intake",
+    "三大營養素",
+    "蛋白質攝取",
+    "増量 減量 pfc",
+    "pfcバランス",
+    "매크로 계산"
+   ]
+  },
+  {
+   "slug": "shoe-size-converter",
+   "titles": {
+    "en": "Shoe Size Converter"
+   },
+   "description": "Converts shoe sizes across major standards",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "shoe size converter",
+    "shoe size chart",
+    "鞋子尺寸",
+    "鞋碼換算",
+    "靴サイズ 換算",
+    "신발 사이즈 변환"
+   ]
+  },
+  {
+   "slug": "packing-list",
+   "titles": {
+    "en": "Travel Packing List Generator"
+   },
+   "description": "Packing checklist scaled by trip length",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "packing list",
+    "travel checklist",
+    "行李清單",
+    "打包清單",
+    "出國清單",
+    "持ち物リスト",
+    "여행 짐 리스트",
+    "travel packing list generator"
+   ]
+  },
+  {
+   "slug": "wifi-qr-code",
+   "titles": {
+    "en": "Wi-Fi QR Code Generator"
+   },
+   "description": "Printable Wi-Fi QR code card for guests",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "wifi qr code",
+    "wi-fi qr",
+    "wifi qr",
+    "無線網路qr",
+    "wifi分享qr",
+    "wifi qrコード",
+    "와이파이 qr",
+    "wi-fi qr code generator"
+   ]
+  },
+  {
+   "slug": "image-color-picker",
+   "titles": {
+    "en": "Image Color Picker"
+   },
+   "description": "Picks pixel colors and extracts palettes",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja"
+   ],
+   "keywords": [
+    "color picker from image",
+    "eyedropper",
+    "palette from image",
+    "取色器",
+    "圖片取色",
+    "吸管工具",
+    "カラーピッカー",
+    "색상 추출",
+    "image color picker"
+   ]
+  },
+  {
+   "slug": "gif-maker",
+   "titles": {
+    "en": "GIF Maker from Images"
+   },
+   "description": "Builds GIF animations from images locally",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "gif maker",
+    "make gif",
+    "images to gif",
+    "gif製作",
+    "動圖製作",
+    "gif作成",
+    "gif 만들기",
+    "gif maker from images"
+   ]
+  },
+  {
+   "slug": "screen-recorder",
+   "titles": {
+    "en": "Online Screen Recorder"
+   },
+   "description": "Records screen to local WebM video",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "screen recorder",
+    "record screen",
+    "螢幕錄影",
+    "錄螢幕",
+    "画面録画",
+    "화면 녹화",
+    "online screen recorder"
+   ]
+  },
+  {
+   "slug": "voice-recorder",
+   "titles": {
+    "en": "Online Voice Recorder"
+   },
+   "description": "Records microphone audio as WebM or WAV",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "voice recorder",
+    "audio recorder",
+    "record audio",
+    "錄音",
+    "線上錄音",
+    "録音",
+    "녹음기",
+    "online voice recorder"
+   ]
+  },
+  {
+   "slug": "photo-collage",
+   "titles": {
+    "en": "Photo Collage Maker"
+   },
+   "description": "Grid photo collages exported as PNG or JPG",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "photo collage",
+    "collage maker",
+    "photo grid",
+    "拼貼",
+    "照片拼貼",
+    "拼圖照片",
+    "コラージュ",
+    "사진 콜라주",
+    "photo collage maker"
+   ]
+  },
+  {
+   "slug": "meme-generator",
+   "titles": {
+    "en": "Meme Generator"
+   },
+   "description": "Adds captions to your own images",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "meme generator",
+    "meme maker",
+    "梗圖",
+    "迷因",
+    "梗圖產生",
+    "ミーム作成",
+    "밈 생성기",
+    "짤 만들기"
+   ]
+  },
+  {
+   "slug": "signature-maker",
+   "titles": {
+    "en": "Online Signature Maker"
+   },
+   "description": "Draw or type signatures as PNG or SVG",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "signature maker",
+    "e-signature",
+    "draw signature",
+    "簽名產生",
+    "手寫簽名",
+    "電子簽名",
+    "署名作成",
+    "서명 만들기",
+    "online signature maker"
+   ]
+  },
+  {
+   "slug": "memory-match",
+   "titles": {
+    "en": "Memory Match Card Game"
+   },
+   "description": "Emoji card matching game in three grids",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "memory game",
+    "card matching game",
+    "concentration game",
+    "翻牌遊戲",
+    "記憶遊戲",
+    "神経衰弱",
+    "카드 뒤집기",
+    "memory match card game"
+   ]
+  },
+  {
+   "slug": "aim-trainer",
+   "titles": {
+    "en": "Aim Trainer & Click Reaction Test"
+   },
+   "description": "Target reaction time and accuracy test",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "aim trainer",
+    "click test",
+    "瞄準練習",
+    "エイム練習",
+    "에임 연습",
+    "aim trainer & click reaction test"
+   ]
+  },
+  {
+   "slug": "math-drill",
+   "titles": {
+    "en": "Mental Math Drill"
+   },
+   "description": "Timed arithmetic practice in three tiers",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "mental math",
+    "arithmetic practice",
+    "math drill",
+    "心算練習",
+    "速算",
+    "計算練習",
+    "암산 연습",
+    "mental math drill"
+   ]
+  },
+  {
+   "slug": "lorem-ipsum",
+   "titles": {
+    "en": "Lorem Ipsum Generator"
+   },
+   "description": "Placeholder text in three languages",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "keywords": [
+    "lorem ipsum",
+    "placeholder text",
+    "dummy text",
+    "假文",
+    "填充文字",
+    "ダミーテキスト",
+    "더미 텍스트",
+    "lorem ipsum generator"
+   ]
+  },
+  {
+   "slug": "line-tools",
+   "titles": {
+    "en": "Text Line Tools"
+   },
+   "description": "Dedupe, sort, trim and number text lines",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "remove duplicate lines",
+    "sort lines",
+    "dedupe lines",
+    "移除重複行",
+    "排序行",
+    "去重",
+    "重複行削除",
+    "중복 줄 제거",
+    "text line tools"
+   ]
+  },
+  {
+   "slug": "severance-pay-tw",
+   "titles": {
+    "en": "Taiwan Severance Pay Calculator"
+   },
+   "description": "Severance pay and notice period calculator",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "severance pay",
+    "資遣費",
+    "資遣費計算",
+    "預告期間",
+    "taiwan severance pay calculator"
+   ]
+  },
+  {
+   "slug": "electricity-bill-tw",
+   "titles": {
+    "en": "Taipower Electricity Bill & Appliance Calculator"
+   },
+   "description": "Electricity bill estimates by usage tiers",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "electricity bill",
+    "power bill",
+    "電費",
+    "電費計算",
+    "台電電費",
+    "用電度數",
+    "電気代計算",
+    "전기요금 계산",
+    "taipower electricity bill & appliance calculator"
+   ]
+  },
+  {
+   "slug": "salary-converter",
+   "titles": {
+    "en": "Salary Converter"
+   },
+   "description": "Converts salary between annual, monthly, hourly",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "salary converter",
+    "annual to hourly",
+    "hourly to annual",
+    "年薪月薪",
+    "時薪換算",
+    "薪資換算",
+    "年収 時給 換算",
+    "연봉 시급 변환"
+   ]
+  },
+  {
+   "slug": "pdf-compress",
+   "titles": {
+    "en": "PDF Compressor"
+   },
+   "description": "Compresses PDFs locally in the browser",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "compress pdf",
+    "pdf compressor",
+    "reduce pdf size",
+    "pdf壓縮",
+    "壓縮pdf",
+    "pdf圧縮",
+    "pdf 압축"
+   ]
+  },
+  {
+   "slug": "pdf-rotate-reorder",
+   "titles": {
+    "en": "PDF Rotate, Reorder & Delete Pages"
+   },
+   "description": "Rotates, reorders and deletes PDF pages",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "rotate pdf",
+    "reorder pdf pages",
+    "delete pdf pages",
+    "pdf旋轉",
+    "pdf頁面排序",
+    "刪除pdf頁面",
+    "pdf 回転",
+    "pdf 페이지 회전",
+    "pdf rotate, reorder & delete pages"
+   ]
+  },
+  {
+   "slug": "passport-photo-maker",
+   "titles": {
+    "en": "Passport & ID Photo Sheet Maker"
+   },
+   "description": "Passport photo sheets at 300 DPI",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "passport photo",
+    "id photo",
+    "證件照",
+    "大頭照",
+    "護照照片",
+    "証明写真",
+    "증명사진",
+    "여권사진",
+    "passport & id photo sheet maker"
+   ]
+  },
+  {
+   "slug": "audio-trimmer",
+   "titles": {
+    "en": "Online Audio Trimmer & Fade In/Out"
+   },
+   "description": "Trims audio with fades, exports WAV locally",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "audio trimmer",
+    "cut mp3",
+    "trim audio",
+    "剪音樂",
+    "音檔剪輯",
+    "裁剪音訊",
+    "音声カット",
+    "오디오 자르기",
+    "online audio trimmer & fade in/out"
+   ]
+  },
+  {
+   "slug": "temperature-converter",
+   "titles": {
+    "en": "Temperature Converter"
+   },
+   "description": "Converts Celsius, Fahrenheit and Kelvin",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "temperature converter",
+    "celsius to fahrenheit",
+    "fahrenheit to celsius",
+    "溫度換算",
+    "攝氏華氏",
+    "温度変換",
+    "온도 변환"
+   ]
+  },
+  {
+   "slug": "aspect-ratio-calculator",
+   "titles": {
+    "en": "Aspect Ratio & Resolution Calculator"
+   },
+   "description": "Simplifies width and height into aspect ratios",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "aspect ratio calculator",
+    "resolution calculator",
+    "長寬比",
+    "畫面比例",
+    "アスペクト比",
+    "화면 비율",
+    "aspect ratio & resolution calculator"
+   ]
+  },
+  {
+   "slug": "gpa-calculator",
+   "titles": {
+    "en": "GPA Calculator"
+   },
+   "description": "GPA on 4.0 and 4.3 scales",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "gpa calculator",
+    "grade point average",
+    "gpa換算",
+    "成績平均",
+    "gpa計算",
+    "학점 계산"
+   ]
+  },
+  {
+   "slug": "pet-age-calculator",
+   "titles": {
+    "en": "Pet Age Calculator"
+   },
+   "description": "Converts cat and dog ages to human years",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "dog age",
+    "cat age",
+    "pet age in human years",
+    "狗狗年齡",
+    "貓咪年齡",
+    "寵物年齡",
+    "犬の年齢",
+    "강아지 나이",
+    "pet age calculator"
+   ]
+  },
+  {
+   "slug": "og-preview",
+   "titles": {
+    "en": "Social Share Card Preview & Meta / OG Generator"
+   },
+   "description": "Previews social share cards across platforms",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "open graph preview",
+    "og image preview",
+    "meta tag generator",
+    "分享預覽",
+    "og預覽",
+    "ogp確認",
+    "오픈그래프",
+    "social share card preview & meta / og generator"
+   ]
+  },
+  {
+   "slug": "number-base-converter",
+   "titles": {
+    "en": "Number Base Converter"
+   },
+   "description": "Converts numbers across bases 2-36",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "number base converter",
+    "binary to decimal",
+    "hex to decimal",
+    "進位轉換",
+    "二進位",
+    "十六進位",
+    "進数変換",
+    "진법 변환"
+   ]
+  },
+  {
+   "slug": "markdown-table-generator",
+   "titles": {
+    "en": "Markdown Table Generator"
+   },
+   "description": "Builds Markdown tables from pasted spreadsheet data",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "markdown table",
+    "table generator",
+    "excel to markdown",
+    "markdown表格",
+    "マークダウン 表",
+    "마크다운 표",
+    "markdown table generator"
+   ]
+  },
+  {
+   "slug": "game-2048",
+   "titles": {
+    "en": "2048 Puzzle Game"
+   },
+   "description": "Tile-merging puzzle with undo",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "2048",
+    "2048 game",
+    "2048遊戲",
+    "2048 puzzle game"
+   ]
+  },
+  {
+   "slug": "military-recall-tw",
+   "titles": {
+    "en": "Taiwan Military Recall Calculator"
+   },
+   "description": "Recall training rules and allowances explained",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "military recall",
+    "教召",
+    "教育召集",
+    "召集費",
+    "taiwan military recall calculator"
+   ]
+  },
+  {
+   "slug": "childcare-subsidy-tw",
+   "titles": {
+    "en": "Taiwan Childcare Subsidy Calculator"
+   },
+   "description": "Combines national and city birth subsidies",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "childcare subsidy",
+    "育兒津貼",
+    "生育補助",
+    "托育補助",
+    "taiwan childcare subsidy calculator"
+   ]
+  },
+  {
+   "slug": "foreign-caregiver-cost-tw",
+   "titles": {
+    "en": "Taiwan Foreign Caregiver Cost Calculator"
+   },
+   "description": "Monthly cost of a live-in foreign caregiver",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "foreign caregiver cost",
+    "外籍看護",
+    "外看費用",
+    "請看護費用",
+    "taiwan foreign caregiver cost calculator"
+   ]
+  },
+  {
+   "slug": "webm-to-mp4",
+   "titles": {
+    "en": "WebM to MP4 Converter"
+   },
+   "description": "Converts WebM videos to MP4 locally",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "webm to mp4",
+    "video converter",
+    "影片轉mp4",
+    "webm轉mp4",
+    "動画変換 mp4",
+    "동영상 mp4 변환",
+    "webm to mp4 converter"
+   ]
+  },
+  {
+   "slug": "japan-snow-depth-map",
+   "titles": {
+    "en": "Japan Snow Depth Map"
+   },
+   "description": "Japan snow depth station ranking map",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "japan snow depth",
+    "japan ski snow",
+    "日本積雪",
+    "日本雪況",
+    "積雪深",
+    "積雪情報",
+    "일본 적설",
+    "japan snow depth map"
+   ]
+  },
+  {
+   "slug": "canada-snow-depth-map",
+   "titles": {
+    "en": "Canada Snow Depth Map"
+   },
+   "description": "Canada snow depth station ranking map",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "canada snow depth",
+    "加拿大積雪",
+    "加拿大雪況",
+    "canada snow depth map"
+   ]
+  },
+  {
+   "slug": "china-snow-forecast-map",
+   "titles": {
+    "en": "Xinjiang & Harbin Snow Forecast Map"
+   },
+   "description": "Snow forecasts for Xinjiang and Harbin",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "harbin snow",
+    "xinjiang snow forecast",
+    "哈爾濱 下雪",
+    "新疆 降雪",
+    "雪預報",
+    "xinjiang & harbin snow forecast map"
+   ]
+  },
+  {
+   "slug": "my-kanji-of-the-year",
+   "titles": {
+    "en": "My Kanji of the Year Quiz"
+   },
+   "description": "Quiz to find your kanji of the year",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "kanji of the year",
+    "年度漢字",
+    "今年の漢字",
+    "my kanji of the year quiz"
+   ]
+  },
+  {
+   "slug": "korea-snow-forecast-map",
+   "titles": {
+    "en": "South Korea Ski Snow Forecast Map"
+   },
+   "description": "Snow forecasts for South Korean ski resorts",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "korea ski snow forecast",
+    "韓國滑雪 雪況",
+    "韓國降雪",
+    "한국 스키 적설",
+    "south korea ski snow forecast map"
+   ]
+  },
+  {
+   "slug": "swiss-snow-depth-map",
+   "titles": {
+    "en": "Swiss Snow Depth Map"
+   },
+   "description": "Swiss snow depth station ranking map",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "switzerland snow depth",
+    "swiss ski snow",
+    "瑞士積雪",
+    "瑞士雪況",
+    "swiss snow depth map"
+   ]
+  },
+  {
+   "slug": "global-aurora-3d-map",
+   "titles": {
+    "en": "Global Aurora 3D Globe"
+   },
+   "description": "3D globe of aurora probabilities and clouds",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "aurora forecast",
+    "northern lights forecast",
+    "aurora map",
+    "極光預報",
+    "極光",
+    "オーロラ予報",
+    "오로라 예보",
+    "global aurora 3d globe"
+   ]
+  },
+  {
+   "slug": "sweden-snow-depth-map",
+   "titles": {
+    "en": "Sweden Snow Depth Map"
+   },
+   "description": "Sweden snow depth station ranking map",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "sweden snow depth",
+    "瑞典積雪",
+    "sweden snow depth map"
+   ]
+  },
+  {
+   "slug": "finland-snow-depth-map",
+   "titles": {
+    "en": "Finland Snow Depth Map"
+   },
+   "description": "Finland snow depth station ranking map",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "finland snow depth",
+    "芬蘭積雪",
+    "finland snow depth map"
+   ]
+  },
+  {
+   "slug": "france-snow-depth-map",
+   "titles": {
+    "en": "France Snow Depth Map"
+   },
+   "description": "France mountain snow depth ranking map",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "france snow depth",
+    "alps snow",
+    "法國積雪",
+    "阿爾卑斯雪況",
+    "france snow depth map"
+   ]
+  },
+  {
+   "slug": "minesweeper",
+   "titles": {
+    "en": "Minesweeper Online"
+   },
+   "description": "Classic minesweeper from beginner to expert",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "minesweeper",
+    "踩地雷",
+    "掃雷",
+    "マインスイーパー",
+    "지뢰찾기",
+    "minesweeper online"
+   ]
+  },
+  {
+   "slug": "pinyin-zhuyin",
+   "titles": {
+    "en": "Chinese to Pinyin and Zhuyin Converter"
+   },
+   "description": "Converts Chinese text to Pinyin or Zhuyin",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "pinyin converter",
+    "zhuyin",
+    "bopomofo",
+    "拼音",
+    "注音",
+    "國字轉注音",
+    "中文轉拼音",
+    "ピンイン",
+    "병음",
+    "chinese to pinyin and zhuyin converter"
+   ]
+  },
+  {
+   "slug": "uuid-generator",
+   "titles": {
+    "en": "UUID Generator: v4 and v7, Bulk"
+   },
+   "description": "Generates v4 and v7 UUIDs in bulk",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "uuid generator",
+    "guid generator",
+    "uuid v4",
+    "uuid v7",
+    "uuid",
+    "guid",
+    "uuid生成",
+    "uuid 생성",
+    "uuid generator: v4 and v7, bulk"
+   ]
+  },
+  {
+   "slug": "css-gradient",
+   "titles": {
+    "en": "CSS Gradient Generator"
+   },
+   "description": "Builds linear and radial CSS gradients",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "css gradient",
+    "gradient generator",
+    "linear gradient",
+    "漸層",
+    "漸層產生",
+    "css漸層",
+    "グラデーション",
+    "그라데이션",
+    "css gradient generator"
+   ]
+  },
+  {
+   "slug": "sql-formatter",
+   "titles": {
+    "en": "SQL Formatter and Beautifier"
+   },
+   "description": "Formats SQL queries without running them",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "sql formatter",
+    "sql beautifier",
+    "format sql",
+    "sql格式化",
+    "sql整形",
+    "sql 포맷터",
+    "sql formatter and beautifier"
+   ]
+  },
+  {
+   "slug": "yaml-json-converter",
+   "titles": {
+    "en": "YAML to JSON Converter and Validator"
+   },
+   "description": "Converts YAML to JSON with error reporting",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "yaml to json",
+    "json to yaml",
+    "yaml validator",
+    "yaml轉json",
+    "yaml json 変換",
+    "yaml json 변환",
+    "yaml to json converter and validator"
+   ]
+  },
+  {
+   "slug": "leave-planner-tw",
+   "titles": {
+    "en": "Taiwan 2027 Leave Planner"
+   },
+   "description": "Finds longest long-weekend leave combinations",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "leave planner",
+    "long weekend planner",
+    "請假攻略",
+    "連假攻略",
+    "請假規劃",
+    "請幾天休幾天",
+    "taiwan 2027 leave planner"
+   ]
+  },
+  {
+   "slug": "amount-in-words-tw",
+   "titles": {
+    "en": "Chinese Financial Numerals Converter"
+   },
+   "description": "Converts amounts to Taiwanese formal numerals",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "amount in words",
+    "chinese financial numerals",
+    "大寫金額",
+    "國字大寫",
+    "金額大寫",
+    "壹貳參",
+    "chinese financial numerals converter"
+   ]
+  },
+  {
+   "slug": "dead-pixel-test",
+   "titles": {
+    "en": "Dead Pixel Test"
+   },
+   "description": "Screen patterns to spot defects and bleed",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "dead pixel test",
+    "screen test",
+    "backlight bleed",
+    "壞點測試",
+    "螢幕壞點",
+    "漏光測試",
+    "ドット抜け",
+    "불량화소 테스트"
+   ]
+  },
+  {
+   "slug": "japan-tide-table",
+   "titles": {
+    "en": "Japan Tide Table"
+   },
+   "description": "Japanese port high and low tide times",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "japan tide table",
+    "tide times",
+    "high tide low tide",
+    "潮汐表",
+    "潮汐",
+    "滿潮乾潮",
+    "潮見表",
+    "물때표"
+   ]
+  },
+  {
+   "slug": "east-asia-earthquake-map",
+   "titles": {
+    "en": "East Asia Earthquake Map"
+   },
+   "description": "Recent East Asian earthquakes on a map",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "earthquake map",
+    "recent earthquakes",
+    "地震地圖",
+    "最新地震",
+    "地震速報",
+    "地震マップ",
+    "지진 지도",
+    "east asia earthquake map"
+   ]
+  },
+  {
+   "slug": "world-radio-map",
+   "titles": {
+    "en": "World Radio Map & Random Global Radio"
+   },
+   "description": "Interactive map for listening to internet radio",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "world radio",
+    "internet radio",
+    "online radio",
+    "世界廣播",
+    "網路收音機",
+    "線上電台",
+    "ネットラジオ",
+    "인터넷 라디오",
+    "world radio map & random global radio"
+   ]
+  },
+  {
+   "slug": "satellite-tracker",
+   "titles": {
+    "en": "Live Satellite, ISS & Starlink Pass Tracker"
+   },
+   "description": "Tracks ISS and Starlink satellites live",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "satellite tracker",
+    "iss tracker",
+    "starlink tracker",
+    "衛星追蹤",
+    "國際太空站",
+    "星鏈",
+    "衛星追跡",
+    "위성 추적",
+    "live satellite, iss & starlink pass tracker"
+   ]
+  },
+  {
+   "slug": "global-disaster-map",
+   "titles": {
+    "en": "Global Live Disaster Map"
+   },
+   "description": "Maps wildfires, volcanoes and storms from NASA",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "disaster map",
+    "wildfire map",
+    "volcano map",
+    "災害地圖",
+    "野火地圖",
+    "火山",
+    "災害マップ",
+    "재난 지도",
+    "global live disaster map"
+   ]
+  },
+  {
+   "slug": "typhoon-tracker",
+   "titles": {
+    "en": "West Pacific Typhoon Tracker"
+   },
+   "description": "Typhoon tracks, distances and prep checklist",
+   "locales": [
+    "zh-Hant",
+    "en",
+    "ko"
+   ],
+   "keywords": [
+    "typhoon tracker",
+    "typhoon path",
+    "颱風路徑",
+    "颱風動態",
+    "颱風",
+    "台風進路",
+    "태풍 경로",
+    "west pacific typhoon tracker"
+   ]
+  },
+  {
+   "slug": "taiwan-futures-margin",
+   "titles": {
+    "en": "TAIEX Futures Margin Calculator"
+   },
+   "description": "Calculates TMF margin and margin call levels",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "futures margin calculator",
+    "margin call",
+    "保證金計算",
+    "期貨保證金",
+    "追繳",
+    "維持率",
+    "taiex futures margin calculator"
+   ]
+  },
+  {
+   "slug": "taiwan-index-futures-converter",
+   "titles": {
+    "en": "TX vs MTX vs TMF Converter"
+   },
+   "description": "Converts TX, MTX, and TMF contract values",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "tx mtx tmf",
+    "大台小台微台換算",
+    "微台",
+    "小台換算",
+    "tx vs mtx vs tmf converter"
+   ]
+  },
+  {
+   "slug": "taiwan-futures-settlement-countdown",
+   "titles": {
+    "en": "TAIEX Futures Settlement Countdown"
+   },
+   "description": "Shows TAIEX futures settlement dates",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "futures settlement date",
+    "結算日",
+    "台指期結算",
+    "期貨結算日",
+    "taiex futures settlement countdown"
+   ]
+  },
+  {
+   "slug": "leonardo-da-vinci-quotes",
+   "titles": {
+    "en": "Leonardo da Vinci Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "da vinci",
+    "leonardo",
+    "達文西",
+    "ダ・ヴィンチ",
+    "다빈치",
+    "leonardo da vinci quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "claude-monet-quotes",
+   "titles": {
+    "en": "Claude Monet Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "monet",
+    "莫內",
+    "モネ",
+    "모네",
+    "claude monet quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "vincent-van-gogh-quotes",
+   "titles": {
+    "en": "Vincent van Gogh Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "van gogh",
+    "梵谷",
+    "ゴッホ",
+    "고흐",
+    "vincent van gogh quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "pablo-picasso-quotes",
+   "titles": {
+    "en": "Pablo Picasso Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "picasso",
+    "畢卡索",
+    "ピカソ",
+    "피카소",
+    "pablo picasso quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "salvador-dali-quotes",
+   "titles": {
+    "en": "Salvador Dali Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "dali",
+    "達利",
+    "ダリ",
+    "달리",
+    "salvador dali quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "marc-chagall-quotes",
+   "titles": {
+    "en": "Marc Chagall Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "chagall",
+    "夏卡爾",
+    "シャガール",
+    "샤갈",
+    "marc chagall quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "mark-zuckerberg-quotes",
+   "titles": {
+    "en": "Mark Zuckerberg Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "zuckerberg",
+    "祖克柏",
+    "ザッカーバーグ",
+    "저커버그",
+    "mark zuckerberg quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "bill-gates-quotes",
+   "titles": {
+    "en": "Bill Gates Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "bill gates",
+    "比爾蓋茲",
+    "蓋茲",
+    "ビル・ゲイツ",
+    "빌 게이츠",
+    "bill gates quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "cc-wei-quotes",
+   "titles": {
+    "en": "C. C. Wei Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "c. c. wei",
+    "魏哲家",
+    "c. c. wei quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "johann-sebastian-bach-quotes",
+   "titles": {
+    "en": "Johann Sebastian Bach Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "bach",
+    "巴哈",
+    "バッハ",
+    "바흐",
+    "johann sebastian bach quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "wolfgang-amadeus-mozart-quotes",
+   "titles": {
+    "en": "Wolfgang Amadeus Mozart Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "mozart",
+    "莫札特",
+    "モーツァルト",
+    "모차르트",
+    "wolfgang amadeus mozart quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "ludwig-van-beethoven-quotes",
+   "titles": {
+    "en": "Ludwig van Beethoven Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "beethoven",
+    "貝多芬",
+    "ベートーヴェン",
+    "베토벤",
+    "ludwig van beethoven quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "franz-schubert-quotes",
+   "titles": {
+    "en": "Franz Schubert Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "schubert",
+    "舒伯特",
+    "シューベルト",
+    "슈베르트",
+    "franz schubert quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "frederic-chopin-quotes",
+   "titles": {
+    "en": "Frederic Chopin Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "chopin",
+    "蕭邦",
+    "ショパン",
+    "쇼팽",
+    "frederic chopin quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "johannes-brahms-quotes",
+   "titles": {
+    "en": "Johannes Brahms Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "brahms",
+    "布拉姆斯",
+    "ブラームス",
+    "브람스",
+    "johannes brahms quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "claude-debussy-quotes",
+   "titles": {
+    "en": "Claude Debussy Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "debussy",
+    "德布西",
+    "ドビュッシー",
+    "드뷔시",
+    "claude debussy quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "giuseppe-verdi-quotes",
+   "titles": {
+    "en": "Giuseppe Verdi Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "verdi",
+    "威爾第",
+    "ヴェルディ",
+    "베르디",
+    "giuseppe verdi quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "thales-quotes",
+   "titles": {
+    "en": "Thales of Miletus Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "thales",
+    "泰勒斯",
+    "タレス",
+    "thales of miletus quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "socrates-quotes",
+   "titles": {
+    "en": "Socrates Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "socrates",
+    "蘇格拉底",
+    "ソクラテス",
+    "소크라테스",
+    "socrates quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "plato-quotes",
+   "titles": {
+    "en": "Plato Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "plato",
+    "柏拉圖",
+    "プラトン",
+    "플라톤",
+    "plato quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "aristotle-quotes",
+   "titles": {
+    "en": "Aristotle Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "aristotle",
+    "亞里斯多德",
+    "アリストテレス",
+    "아리스토텔레스",
+    "aristotle quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "laozi-quotes",
+   "titles": {
+    "en": "Laozi Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "laozi",
+    "lao tzu",
+    "老子",
+    "노자",
+    "laozi quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "confucius-quotes",
+   "titles": {
+    "en": "Confucius Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "confucius",
+    "孔子",
+    "공자",
+    "confucius quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "guiguzi-quotes",
+   "titles": {
+    "en": "Guiguzi Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "guiguzi",
+    "鬼谷子",
+    "guiguzi quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "gautama-buddha-quotes",
+   "titles": {
+    "en": "Gautama Buddha Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "buddha",
+    "佛陀",
+    "釋迦牟尼",
+    "ブッダ",
+    "부처",
+    "gautama buddha quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "albert-einstein-quotes",
+   "titles": {
+    "en": "Albert Einstein Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "einstein",
+    "愛因斯坦",
+    "アインシュタイン",
+    "아인슈타인",
+    "albert einstein quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "nikola-tesla-quotes",
+   "titles": {
+    "en": "Nikola Tesla Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "tesla",
+    "nikola tesla",
+    "特斯拉",
+    "テスラ",
+    "테슬라",
+    "nikola tesla quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "stephen-hawking-quotes",
+   "titles": {
+    "en": "Stephen Hawking Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "hawking",
+    "霍金",
+    "ホーキング",
+    "호킹",
+    "stephen hawking quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "isaac-newton-quotes",
+   "titles": {
+    "en": "Isaac Newton Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "newton",
+    "牛頓",
+    "ニュートン",
+    "뉴턴",
+    "isaac newton quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "galileo-galilei-quotes",
+   "titles": {
+    "en": "Galileo Galilei Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "galileo",
+    "伽利略",
+    "ガリレオ",
+    "갈릴레오",
+    "galileo galilei quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "marie-curie-quotes",
+   "titles": {
+    "en": "Marie Curie Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "marie curie",
+    "居禮夫人",
+    "キュリー",
+    "퀴리",
+    "marie curie quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "dmitri-mendeleev-quotes",
+   "titles": {
+    "en": "Dmitri Mendeleev Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "mendeleev",
+    "門得列夫",
+    "メンデレーエフ",
+    "dmitri mendeleev quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "charles-darwin-quotes",
+   "titles": {
+    "en": "Charles Darwin Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "darwin",
+    "達爾文",
+    "ダーウィン",
+    "다윈",
+    "charles darwin quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "rosalind-franklin-quotes",
+   "titles": {
+    "en": "Rosalind Franklin Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "rosalind franklin",
+    "富蘭克林",
+    "rosalind franklin quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "thomas-edison-quotes",
+   "titles": {
+    "en": "Thomas Edison Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "edison",
+    "愛迪生",
+    "エジソン",
+    "에디슨",
+    "thomas edison quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  },
+  {
+   "slug": "adam-smith-quotes",
+   "titles": {
+    "en": "Adam Smith Quotes"
+   },
+   "description": "Sourced quotes with downloadable PNG cards",
+   "locales": [
+    "zh-Hant",
+    "en"
+   ],
+   "keywords": [
+    "adam smith",
+    "亞當斯密",
+    "アダム・スミス",
+    "애덤 스미스",
+    "adam smith quotes",
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ],
+   "requires_any": [
+    "quote",
+    "quotes",
+    "quote card",
+    "名言",
+    "語錄",
+    "名句",
+    "金句",
+    "名言卡",
+    "名言集",
+    "格言",
+    "명언"
+   ]
+  }
+ ]
+}

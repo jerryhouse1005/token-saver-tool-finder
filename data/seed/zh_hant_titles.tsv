@@ -1,0 +1,80 @@
+# slug	繁體中文標題 (source: https://daytoolhub.com/llms.txt, partial read 2026-12-18; update_index.py fills the rest)
+buffett-quotes	致敬股神巴菲特紀念圖卡
+taiwan-trader-toolkit	台指期交易工具箱
+charlie-munger-quotes	致敬查理・蒙格
+elon-musk-quotes	馬斯克語錄
+steve-jobs-quotes	賈伯斯名言
+naval-ravikant-quotes	納瓦爾語錄
+currency	匯率換算
+calendar-2027	2027 年月曆與各國國定假日
+mortgage	房貸試算計算機
+compound-interest	複利與定期定額試算
+image-converter	圖片格式轉換器
+audio-converter	音檔格式轉換器
+image-to-svg	圖片轉 SVG
+bmi-tdee	BMI 與 TDEE 計算機
+food-nutrition	食物營養與卡路里計算機
+tarot	線上塔羅牌占卜
+temple-lots	廟宇線上求籤與擲筊
+moon-blocks	線上擲筊（擲杯）
+bazi	八字命理排盤
+ziwei	紫微斗數命盤
+iching	易經六十四卦卜卦
+astrology	西洋占星術本命盤
+life-path	生命靈數計算機
+omikuji	日本神社御神籤
+horoscope	十二星座運勢占卜
+muse-invite-codes	Muse 邀請碼分享
+lottery-numbers	樂透幸運號碼產生器
+calculator	標準計算機
+lucky-wheel	幸運轉盤抽籤器
+pomodoro-timer	線上番茄鐘
+countdown-timer	線上倒數計時器
+hourglass-timer	線上免費沙漏
+raffle-draw	線上抽獎工具
+habit-tracker	任務打卡與圓餅進度表
+age-workdays	年齡與工作日計算機
+audio-track-separator	立體聲音軌分離
+image-watermark	圖片加浮水印
+video-watermark	影片加浮水印
+remove-image-background	圖片去背 PNG
+music-tempo-pitch	音樂 BPM 與調性分析、變速升降調
+name-svg-avatar	名字生成雙色 SVG 頭像
+pdf-redaction	PDF 塗黑遮罩工具
+white-noise	白噪音與自然環境音
+flashcards	單字複習卡
+sky-lantern	線上放天燈
+word-counter	線上字數統計器
+black-noise	黑噪音與城市音效
+decibel-meter	線上免費分貝測試儀
+snake-game	貪吃蛇遊戲
+whitespace-converter	空白與換行轉換器
+air-shooter	星際攔截｜2D 飛機射擊
+srt-to-text	SRT 字幕轉文字稿
+audio-to-text	音訊轉文字
+qr-code-generator	QR Code 產生器
+led-marquee	LED 跑馬燈
+scoreboard	比賽計分板
+password-generator	高強度密碼產生器
+pie-chart-maker	圓餅圖製作工具
+gantt-chart-maker	甘特圖製作工具
+bar-chart-maker	柱狀圖製作工具
+line-chart-maker	折線圖製作工具
+heatmap-maker	熱力圖製作工具
+scatter-plot-maker	點陣分布圖製作工具（散佈圖）
+url-codec	URL 編碼／解碼工具
+bingo-game	賓果遊戲與開號
+jwt-decoder	JWT Payload 解碼與驗證工具
+dice-roller	擲骰子遊戲
+coin-flip	擲硬幣遊戲
+ticket-countdown	搶票倒數計時器
+shopping-countdown	搶購倒數計時器
+scientific-calculator	工程計算機（工業／科學計算機）
+christmas-party-slots	聖誕派對拉霸
+lot-draw-game	抽籤遊戲
+markdown-editor	Markdown 編輯器
+stardust-maze	星塵吞吞
+planning-poker	敏捷開發估時卡
+emoji-copy	Emoji 表情符號複製
+ip-monitor	IP 檢查與異動監控
+symbol-copy	特殊符號複製
